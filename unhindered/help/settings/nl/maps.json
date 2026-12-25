@@ -1,0 +1,47 @@
+[
+ {
+  "card": "Omstandigheid",
+  "about": "Waar en hoe je zit (plek, licht, afstand): elke omstandigheid heeft een eigen training en gezichtsmodel. Opnames horen bij de omstandigheid die je kiest bij de vraag ervoor.",
+  "items": [
+   [
+    "Actieve omstandigheid",
+    ""
+   ],
+   [
+    "Dit profiel gebruikt",
+    ""
+   ],
+   [
+    "Omstandigheden…",
+    ""
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Ontspannen gezicht",
+  "about": "Waar elke kaart mee vergeleken wordt: je gezicht ontspannen terwijl je hoofd overal heen beweegt (80 s, een stip volgen). Een kaart onderscheidt een gebaar hiervan; zonder deze opname kan een kaart alleen de korte rustmomenten van zijn eigen training gebruiken. Neem het één keer per situatie op, en opnieuw als het licht of je houding verandert; elke kaart van de situatie wordt er opnieuw mee gemaakt.",
+  "items": [
+   [
+    "Toon op het gezicht",
+    ""
+   ],
+   [
+    "Ontspannen gezicht opnemen",
+    ""
+   ]
+  ],
+  "shot": 2
+ },
+ {
+  "card": "Kaarten: waar elk gebaar werkt",
+  "about": "Voor de omstandigheid die nu geldt, uit je eigen trainingen: groen en effen = herkend en zelden vanzelf, oranje met stipjes = matig, rood met strepen = mislukt waarschijnlijk of gaat vanzelf af, grijs geruit = geen gegevens. Links/rechts = je hoofd draaien, boven/onder = omhoog/omlaag kijken; + = het midden van het scherm, de stip = je hoofd nu. Nog niet getraind: Trainen neemt alleen dat gebaar op (in het midden, een stip volgend, vrij bewegend; dubbele gebaren en hoofdbewegingen op hun eigen manier).",
+  "items": [
+   [
+    "Trainen",
+    ""
+   ]
+  ],
+  "shot": 3
+ }
+]

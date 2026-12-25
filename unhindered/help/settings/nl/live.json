@@ -1,0 +1,44 @@
+[
+ {
+  "card": "Nog niet gekalibreerd",
+  "about": "Uitvoer staat uit zodat de aanwijzer niet rondspringt met ruwe standaardbereiken. Kalibreer één keer (ongeveer een minuut): kijk met je hoofd naar 5 markeringen, End of Spatie bij elk.",
+  "items": [
+   [
+    "Nu kalibreren",
+    ""
+   ],
+   [
+    "Turn on anyway",
+    ""
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Instellen",
+  "about": "",
+  "items": [
+   [
+    "Kalibreren…",
+    ""
+   ],
+   [
+    "Opnemen (2,5 min)",
+    ""
+   ],
+   [
+    "Afstemmen op laatste opname",
+    ""
+   ],
+   [
+    "Koppelingen openen",
+    ""
+   ],
+   [
+    "Cameramuis openen",
+    ""
+   ]
+  ],
+  "shot": 2
+ }
+]

@@ -1,0 +1,19 @@
+[
+ {
+  "card": "Your head",
+  "about": "",
+  "items": [
+   [
+    "In Games mode the head moves",
+    "the stick the head moves works like the mouse in Games mode: the dead zone, curve and speed settings of the Mouse page apply (full deflection = top speed)"
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Buttons",
+  "about": "Bound parts are coloured; a part lights up while it is held.",
+  "items": [],
+  "shot": 2
+ }
+]

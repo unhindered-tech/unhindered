@@ -1,0 +1,289 @@
+[
+ {
+  "card": "Taal",
+  "about": "",
+  "items": [
+   [
+    "Taal",
+    "werkt na het herstarten van de app (Afsluiten, dan opnieuw starten)"
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Tracker",
+  "about": "",
+  "items": [
+   [
+    "Camera",
+    ""
+   ],
+   [
+    "Beeld",
+    "voor een camera die ondersteboven of op zijn kant hangt (aan een bed of een rolstoel bijvoorbeeld): ondersteboven wordt het gezicht helemaal niet gevonden; op zijn kant wel, maar je hoofd draaien zou dan als knikken tellen. De pagina Live laat het resultaat zien"
+   ],
+   [
+    "Uitvoer",
+    "OpenTrack UDP gaat alleen naar deze computer (poort hieronder)"
+   ],
+   [
+    "UDP-poort",
+    ""
+   ],
+   [
+    "Veranderen bij Koppelingen",
+    "Aan/uit-toets. End zet volgen aan en uit: een koppeling (\"Aan/uit-toets\"), dus je kunt hem uitzetten, een andere toets geven, of een geluid of gebaar toevoegen dat hetzelfde doet"
+   ],
+   [
+    "Gekoppelde toetsen en schakelaars",
+    "een toets of schakelaar die als trigger is gekoppeld (en de aan/uit-toets) wordt normaal weggehouden bij het programma dat voor staat, zodat hij daar niet ook typt. Daardoor verliest dat programma bij elke druk even het toetsenbord, en een schermlezer leest dan het hele venster opnieuw voor; terwijl er een draait wordt de toets alleen gevolgd"
+   ]
+  ],
+  "shot": 2
+ },
+ {
+  "card": "Meer camera's",
+  "about": "Naast de hoofdcamera (hierboven) kunnen meer camera's elk één ding doen: naar je handen kijken (bv. een camera gericht op een hand op het bureau), of je gezicht vanuit een andere hoek zien, links of rechts van het scherm, zodat je je hoofd verder kunt draaien. Elke camera kost rekenkracht; camera's op dezelfde USB-poort delen de bandbreedte (een lagere resolutie of minder beelden per seconde bij Instellingen helpt).",
+  "items": [
+   [
+    "+ Camera toevoegen",
+    ""
+   ],
+   [
+    "Computer",
+    "een oude of trage computer: ongeveer de helft van het werk voor de hoofdcamera, volgen iets minder vloeiend. Herstart de camera."
+   ],
+   [
+    "Volle beeldsnelheid bij weinig licht",
+    "webcams zoals de Logitech C920 en BRIO halveren bij weinig licht hun beeldsnelheid (30 -> 15 per seconde) om het beeld lichter te maken; aangevinkt houden ze 30 en wordt het beeld donkerder. Vloeiender volgen, snellere gebaren. Werkt zodra de camera's herstarten."
+   ],
+   [
+    "Een gezichtscamera neemt over als de hoofdcamera je gezicht kwijt is",
+    ""
+   ]
+  ],
+  "shot": 3
+ },
+ {
+  "card": "Kleuren en tekst van de app",
+  "about": "Grotere tekst en meer ruimte tussen de letters maken lezen voor sommige mensen makkelijker; de kleurenblind-veilige kleuren blijven van elkaar te onderscheiden bij elke gangbare vorm van kleurenblindheid.",
+  "items": [
+   [
+    "Tekstgrootte",
+    ""
+   ],
+   [
+    "Letters",
+    "gemaakt voor slechtzienden: letters die je snel verwart, zoals I l 1 en O 0, zien er anders uit"
+   ],
+   [
+    "Letterafstand",
+    "de woordafstand groeit mee"
+   ],
+   [
+    "Uiterlijk",
+    "de knop boven in het venster wisselt tussen licht en donker"
+   ],
+   [
+    "Kleuren",
+    "voor goed / waarschuwing / slecht en de veilige-zonekaarten"
+   ],
+   [
+    "Hulpteksten",
+    "schermlezers lezen ze nog steeds bij elke instelling voor; de pagina Help (F1) legt elke pagina uit"
+   ]
+  ],
+  "shot": 4
+ },
+ {
+  "card": "Wat deze computer aankan",
+  "about": "Meet de zware onderdelen hier (gezichtsvolger, handgebaren, voorlezen, dicteren, tekst van het scherm, woordsuggesties) en zegt wat goed werkt, wat een lichtere instelling nodig heeft en wat beter uit kan. Er wordt geen camera of microfoon gebruikt.",
+  "items": [
+   [
+    "Deze computer testen",
+    ""
+   ],
+   [
+    "Dit advies gebruiken",
+    ""
+   ]
+  ],
+  "shot": 5
+ },
+ {
+  "card": "App",
+  "about": "",
+  "items": [
+   [
+    "Camerabeeld in het venster",
+    "gemeten: maakt voor de processor geen echt verschil (het volgen zelf kost de tijd); uit = de resultaten zien zonder je beeld"
+   ],
+   [
+    "Volgen starten als de app opent",
+    ""
+   ],
+   [
+    "Venster sluiten blijft volgen (pictogram in het paneel)",
+    ""
+   ],
+   [
+    "De pagina Minigames verbergen",
+    "na de volgende start van de app"
+   ],
+   [
+    "Met de computer starten (verborgen in het paneel)",
+    ""
+   ],
+   [
+    "De introductie tonen",
+    ""
+   ],
+   [
+    "Vragen voor het verwijderen",
+    "een koppeling, macro, spraakopdracht, pad, profiel of omstandigheid: uit = meteen weg. Opnames verwijderen en opnieuw beginnen vragen het altijd"
+   ],
+   [
+    "Experimentele functies tonen",
+    "delen die nog niet genoeg zijn uitgeprobeerd om op te vertrouwen, gemarkeerd met Experimenteel: oogvolgen (de loep die je ogen volgt), de instelhulp, gebaren die nog niet af zijn, onderzoeksopnames. Ze kunnen nog veranderen, of bij jou niet werken"
+   ]
+  ],
+  "shot": 6
+ },
+ {
+  "card": "Vergrendelen bij afwezigheid",
+  "about": "Vergrendel het scherm als de camera een tijdje geen gezicht ziet (je liep weg). Werkt zolang de tracker draait. Je gezicht met een hand bedekken telt ook als weg.",
+  "items": [
+   [
+    "Scherm vergrendelen als ik weg ben",
+    "gebruikt de eigen vergrendeling van het bureaublad (cinnamon-screensaver)"
+   ],
+   [
+    "Weg gedurende",
+    "zo lang geen gezicht vergrendelt het scherm"
+   ]
+  ],
+  "shot": 7
+ },
+ {
+  "card": "Vanzelf starten",
+  "about": "Opnames, minigames en de oogkalibratie vullen het scherm en starten vanzelf na het aftellen, zodat ze zonder handen werken. Spatie start ze eerder, Esc stopt.",
+  "items": [
+   [
+    "Start na",
+    ""
+   ]
+  ],
+  "shot": 8
+ },
+ {
+  "card": "Pauzes",
+  "about": "Lang met je hoofd aanwijzen vermoeit de nek. Een korte herinnering na een tijd gebruik (volgen aan en je gezicht in beeld); een pauze van twee minuten of meer laat de telling opnieuw beginnen.",
+  "items": [
+   [
+    "Herinner me",
+    ""
+   ]
+  ],
+  "shot": 9
+ },
+ {
+  "card": "Berichten",
+  "about": "Unhindered laat op het scherm zien wat het deed en wat er misging, ook terwijl je in een ander programma werkt. Waarschuwingen kunnen in plaats daarvan in het eigen venster van Unhindered blijven, zodat ze nooit over een presentatie, een videogesprek of een spel heen komen.",
+  "items": [
+   [
+    "Waarschuwingen",
+    "in het venster staan ze in een regel onder de bovenbalk tot je die sluit; wat je zelf vroeg (luisteren, voorlezen, gekopieerd) zie je nog steeds waar je bent"
+   ],
+   [
+    "Laat zien wat ik net activeerde",
+    "een klein blok boven elk programma: de koppeling die afging en wat die deed, en de telling terwijl je telt (Kus: 2 van 3)"
+   ],
+   [
+    "Waar",
+    ""
+   ],
+   [
+    "De tekst",
+    ""
+   ],
+   [
+    "Ook over programma's op volledig scherm",
+    "games, video's en presentaties; uit: het blijft weg zolang er een vooraan staat"
+   ],
+   [
+    "Vertel mijn schermlezer wat ik activeerde",
+    ""
+   ]
+  ],
+  "shot": 10
+ },
+ {
+  "card": "Webcam voor vergaderingen",
+  "about": "Zolang Unhindered de camera gebruikt, kunnen Zoom, Teams, Meet en andere programma's dat niet. Unhindered kan zijn beeld doorgeven als een eigen webcam, \"Unhindered camera\": kies die camera in het vergaderprogramma.",
+  "items": [
+   [
+    "Camera doorgeven aan vergaderprogramma's",
+    "je eigen beeld in het vergaderprogramma wordt door dat programma gespiegeld, net als bij een echte camera; anderen zien je goed om"
+   ],
+   [
+    "het camerabeeld (een gewone webcam)",
+    ""
+   ],
+   [
+    "een zwarte achtergrond: alleen wat hieronder getekend wordt",
+    ""
+   ],
+   [
+    "Het gezichtsnet",
+    "de punten van je gezicht, verbonden"
+   ],
+   [
+    "Handen",
+    "de punten van elke hand, verbonden (de handherkenning draait zolang dit aan staat)"
+   ],
+   [
+    "Ondertitels: wat er herkend wordt",
+    "de gebaren, handvormen en tellingen die nu aan staan, onderaan (zoals op de Testpagina)"
+   ],
+   [
+    "Gezichtsmasker (voor de lol)",
+    "volgt je gezicht; een kus stuurt hartjes, een lach fonkelt. Probeer ze allemaal: Minigames > Gezichtsmaskers"
+   ],
+   [
+    "Virtuele camera instellen",
+    ""
+   ]
+  ],
+  "shot": 11
+ },
+ {
+  "card": "Probleemrapport",
+  "about": "Als iets niet werkt en je hulp wilt: een tekst met de versies, je computer, de camera's, een paar instellingen en het einde van het logboek. Je leest hem eerst; er wordt niets verstuurd, je bewaart of kopieert hem en stuurt hem zelf. Je thuismap en de naam van de computer worden weggelaten, en ook je mogelijkheden, opnames en spraakopdrachten.",
+  "items": [
+   [
+    "Rapport maken…",
+    ""
+   ]
+  ],
+  "shot": 12
+ },
+ {
+  "card": "Reservekopieën en opnieuw beginnen",
+  "about": "Een reservekopie bewaart alles wat je hebt ingesteld: instellingen, profielen, kalibratie, getrainde gezichts- en oogmodellen, gebarenkaarten, spraakopdrachten en pads (opnames worden apart bewaard en zitten er niet in). Opnieuw beginnen zet alles in een reservekopie en start alsof de app net geïnstalleerd is. Een reservekopie terugzetten start de app opnieuw.",
+  "items": [
+   [
+    "Nu een reservekopie maken",
+    ""
+   ],
+   [
+    "Reservekopie terugzetten…",
+    ""
+   ],
+   [
+    "Opnieuw beginnen…",
+    ""
+   ]
+  ],
+  "shot": 13
+ }
+]

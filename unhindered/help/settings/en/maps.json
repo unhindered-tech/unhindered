@@ -1,0 +1,47 @@
+[
+ {
+  "card": "Condition",
+  "about": "Where and how you sit (place, light, distance): each condition has its own training and face model. Recordings belong to the condition you pick in the question before them.",
+  "items": [
+   [
+    "Active condition",
+    ""
+   ],
+   [
+    "This profile uses",
+    ""
+   ],
+   [
+    "Conditions…",
+    ""
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Relaxed face",
+  "about": "What every map is compared against: your face relaxed while your head moves everywhere (80 s, following a dot). A map tells a gesture apart from this; without it, a map can only use the short rests of its own training. Record it once per condition, again when the light or how you sit changes; every map of the condition is made again with it.",
+  "items": [
+   [
+    "Show on the face",
+    ""
+   ],
+   [
+    "Record the relaxed face",
+    ""
+   ]
+  ],
+  "shot": 2
+ },
+ {
+  "card": "Maps: where each gesture works",
+  "about": "For the condition in use, from your own trainings: green and plain = recognised and rarely by itself, orange with dots = so-so, red with stripes = likely to fail or fire by itself, grey criss-cross = no data. Left/right = turning your head, top/bottom = looking up/down; + = the screen centre, the dot = your head now. Not trained yet: Train records just that gesture (centred, following a dot, moving freely; doubles and head movements their own way).",
+  "items": [
+   [
+    "Train",
+    ""
+   ]
+  ],
+  "shot": 3
+ }
+]

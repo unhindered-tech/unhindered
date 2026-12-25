@@ -1,0 +1,52 @@
+[
+ {
+  "card": "Calibration",
+  "about": "How far you can turn and nod comfortably: that range then covers the screen. Each new calibration keeps the one before it; restoring swaps them back.",
+  "items": [
+   [
+    "Calibrate head movement…",
+    ""
+   ],
+   [
+    "Restore the previous calibration",
+    ""
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Head movement",
+  "about": "What the camera reads from your head. How the pointer then moves (the mode, speed, steadiness, reversing) is on the Mouse page.",
+  "items": [
+   [
+    "Turn left/right (yaw)",
+    ""
+   ],
+   [
+    "Look up/down (pitch)",
+    ""
+   ],
+   [
+    "Tilt needed",
+    "how far to tilt for the triggers 'Tilt head left/right'"
+   ],
+   [
+    "Tilt does not move the pointer",
+    "tilting turns the head a little too; calibration measures it"
+   ],
+   [
+    "Eyes up/down do not move the pointer",
+    "looking up/down with only your eyes shifts the measured head pitch; this removes it"
+   ],
+   [
+    "Eye correction",
+    "how much; measured 2.2-3.6 for you"
+   ],
+   [
+    "Smoothing off (diagnosis)",
+    "raw head movement straight to the pointer: shaky"
+   ]
+  ],
+  "shot": 2
+ }
+]

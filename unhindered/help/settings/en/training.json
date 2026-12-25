@@ -1,0 +1,71 @@
+[
+ {
+  "card": "What you have recorded",
+  "about": "Per scenario (how you sat: chosen in the question before each recording; older recordings by their answers): the latest date and how many. — = not yet.",
+  "items": [],
+  "shot": 1
+ },
+ {
+  "card": "Face gestures (2.5 min)",
+  "about": "Make each face gesture on cue (in this window, no restart). Afterwards the app fits the face gestures to you and learns how much each one moves your head, so it can undo that.",
+  "items": [
+   [
+    "Start",
+    ""
+   ]
+  ],
+  "shot": 2
+ },
+ {
+  "card": "Face gestures, head turned (3 min)",
+  "about": "The same gestures while your head points at the left, right, top and bottom edge. Afterwards the app learns how each one looks per head direction (e.g. a kiss looking right is not read as mouth-to-the-right). Do 'Face gestures' first.",
+  "items": [
+   [
+    "Start",
+    ""
+   ]
+  ],
+  "shot": 3
+ },
+ {
+  "card": "Relaxed face, head moving (80 s)",
+  "about": "Keep your face relaxed and follow a dot with your head, slowly, then fast, then freely. Afterwards moving your head no longer triggers face gestures (in a test on older recordings: 3x fewer false ones).",
+  "items": [
+   [
+    "Start",
+    ""
+   ]
+  ],
+  "shot": 4
+ },
+ {
+  "card": "Expression while moving (40 s each)",
+  "about": "Hold one expression while your head follows a dot (slow, fast) and then moves freely. One test per expression: the app learns how it looks at every head direction (for 'Correct each expression for a turned head' on the Face page).",
+  "items": [
+   [
+    "Which expression",
+    ""
+   ],
+   [
+    "Start",
+    ""
+   ]
+  ],
+  "shot": 5
+ },
+ {
+  "card": "Double gestures (30 s each)",
+  "about": "Do one expression TWICE, quickly, 6 times, looking at the screen centre. Afterwards the app learns your own double: how long your first one lasts, how long you pause, and how strong a quick second one gets, so your doubles are recognised.",
+  "items": [
+   [
+    "Which double",
+    ""
+   ],
+   [
+    "Start",
+    ""
+   ]
+  ],
+  "shot": 6
+ }
+]

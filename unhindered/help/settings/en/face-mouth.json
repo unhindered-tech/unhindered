@@ -1,0 +1,162 @@
+[
+ {
+  "card": "Fitted to you",
+  "about": "Face gestures work much better fitted to your face: record them once (Training → Face gestures, 2.5 min); the app then learns them.",
+  "items": [
+   [
+    "Fit to my latest face recording",
+    ""
+   ],
+   [
+    "No new expression above",
+    "while your head moves faster, no face gesture starts (one already on stays on); 0 = off. In your moving tests a relaxed face triggered 0.7% of the time below 15 °/s and 26% above 80 °/s"
+   ],
+   [
+    "Correct each expression for a turned head",
+    "needs the 'head turned' / 'expression while moving' recordings. With the speed limit above, in your moving tests (halves it did not learn from): 0.8 instead of 3.0 false starts per minute, the same 62% of held expressions recognised"
+   ],
+   [
+    "Closing both eyes is no wink",
+    "learned at 'Fit' from your winks and the blinks in your other recordings; in a test on recordings it had not seen, 83-100% of both-eyes-closed moments no longer counted as a wink, while 70-94% of real wink frames still did. Needs a Fit after 15 October"
+   ],
+   [
+    "Undo head movement from face gestures",
+    "each gesture moves your head a little (measured in the recording); this removes it"
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Face gestures: where each counts",
+  "about": "Bar = how strongly you do it now (with a fitted face model: 1 = as strong as in your face recording). Red dot = where it starts to count (also its slider), e.g. lower for eyebrows you don't want to raise far. Orange dot = where it lets go again once on: lower keeps a weaker reading held (a smile at an angle). Drag the dots.",
+  "items": [
+   [
+    "Raise eyebrows: counts from",
+    ""
+   ],
+   [
+    "Frown: counts from",
+    ""
+   ],
+   [
+    "Kiss (lips forward): counts from",
+    ""
+   ],
+   [
+    "Smile: counts from",
+    ""
+   ],
+   [
+    "Wink left eye: counts from",
+    ""
+   ],
+   [
+    "Wink right eye: counts from",
+    ""
+   ],
+   [
+    "Mouth to the left: counts from",
+    ""
+   ],
+   [
+    "Mouth to the right: counts from",
+    ""
+   ],
+   [
+    "Show your upper teeth: counts from",
+    ""
+   ],
+   [
+    "One eyebrow up: left: counts from",
+    ""
+   ],
+   [
+    "One eyebrow up: right: counts from",
+    ""
+   ],
+   [
+    "Lower lip up (pout): counts from",
+    ""
+   ],
+   [
+    "Lips in: counts from",
+    ""
+   ],
+   [
+    "Eyes far left: counts from",
+    ""
+   ],
+   [
+    "Eyes far right: counts from",
+    ""
+   ],
+   [
+    "Eyes far up: counts from",
+    ""
+   ],
+   [
+    "Eyes far down: counts from",
+    ""
+   ],
+   [
+    "Open mouth: counts from",
+    ""
+   ],
+   [
+    "Hold still from",
+    "bindings with 'hold still' pause the pointer from here"
+   ],
+   [
+    "Undo head movement from the mouth",
+    "opening the mouth tips the head; calibration measures it"
+   ],
+   [
+    "Keep a click log (numbers only)",
+    "head angles around each mouth opening, for unhindered --learn-clicks"
+   ]
+  ],
+  "shot": 2
+ },
+ {
+  "card": "Counting in a row",
+  "about": "Any gesture done again quickly counts on (Smile ×2, ×3 …); bindings can use 'twice', '3 times' and so on. Also for hand gestures. The count is exact: with only 'twice' set, 3 times does nothing. So the app waits for the pause below before it acts.",
+  "items": [
+   [
+    "Same gesture if back within",
+    "a gesture that is gone shorter than this and comes back is still the same one (a smile lost for a moment stays ×1). Higher: fewer accidental ×2; lower: quicker repeats can count (a quick double kiss relaxes the lips for about 0.07 s)"
+   ]
+  ],
+  "shot": 3
+ },
+ {
+  "card": "Which expressions may be on together",
+  "about": "Without a rule two expressions can be on at the same time (e.g. eyebrows + open mouth). Add a rule where one looks like the other: 'wins over' ignores the second while the first is on; 'or (the stronger one)' keeps only the stronger; 'or (neither when about equal)' also drops both when they are about equal (a blink closes both eyes: no wink).",
+  "items": [
+   [
+    "Remove",
+    ""
+   ],
+   [
+    "New rule: first expression",
+    ""
+   ],
+   [
+    "New rule: how",
+    ""
+   ],
+   [
+    "New rule: second expression",
+    ""
+   ],
+   [
+    "Add rule",
+    ""
+   ],
+   [
+    "Defaults",
+    ""
+   ]
+  ],
+  "shot": 4
+ }
+]

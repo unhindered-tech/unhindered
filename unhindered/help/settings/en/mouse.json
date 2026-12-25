@@ -1,0 +1,32 @@
+[
+ {
+  "card": "Mode",
+  "about": "",
+  "items": [
+   [
+    "Mode",
+    "Gestures only: the head does not move the pointer; a camera mouse or your own mouse does. Your bindings work in every mode."
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Pointer",
+  "about": "",
+  "items": [
+   [
+    "Reverse left/right",
+    ""
+   ],
+   [
+    "Reverse up/down",
+    ""
+   ],
+   [
+    "Typing pause",
+    "the pointer stays still this long after the last key (0 = only while a key is down; switch it off per mode)"
+   ]
+  ],
+  "shot": 2
+ }
+]

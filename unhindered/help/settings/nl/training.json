@@ -1,0 +1,71 @@
+[
+ {
+  "card": "Wat je hebt opgenomen",
+  "about": "Per scenario (hoe je zat: gekozen bij de vraag vóór elke opname; oudere opnames op hun antwoorden): de laatste datum en hoeveel. — = nog niet.",
+  "items": [],
+  "shot": 1
+ },
+ {
+  "card": "Gezichtsgebaren (2,5 min)",
+  "about": "Maak elk gezichtsgebaar op het signaal (in dit venster, geen herstart). Daarna stemt de app de gezichtsgebaren op jou af en leert hoeveel elk je hoofd beweegt, zodat hij dat kan terugdraaien.",
+  "items": [
+   [
+    "Start",
+    ""
+   ]
+  ],
+  "shot": 2
+ },
+ {
+  "card": "Gezichtsgebaren, hoofd gedraaid (3 min)",
+  "about": "Dezelfde gebaren terwijl je hoofd naar de linker-, rechter-, boven- en onderrand wijst. Daarna leert de app hoe elk eruitziet per hoofdrichting (bv. een kus naar rechts kijkend wordt niet als mond-naar-rechts gelezen). Doe eerst 'Gezichtsgebaren'.",
+  "items": [
+   [
+    "Start",
+    ""
+   ]
+  ],
+  "shot": 3
+ },
+ {
+  "card": "Ontspannen gezicht, hoofd beweegt (80 s)",
+  "about": "Houd je gezicht ontspannen en volg een stip met je hoofd, langzaam, dan snel, dan vrij. Daarna laat hoofdbeweging geen gezichtsgebaren meer afgaan (in een test op oudere opnames: 3x minder valse).",
+  "items": [
+   [
+    "Start",
+    ""
+   ]
+  ],
+  "shot": 4
+ },
+ {
+  "card": "Uitdrukking tijdens bewegen (40 s per stuk)",
+  "about": "Houd één uitdrukking vast terwijl je hoofd een stip volgt (langzaam, snel) en daarna vrij beweegt. Eén test per uitdrukking: de app leert hoe die eruitziet bij elke hoofdrichting (voor 'Elke uitdrukking corrigeren voor een gedraaid hoofd' op de pagina Gezicht).",
+  "items": [
+   [
+    "Welke uitdrukking",
+    ""
+   ],
+   [
+    "Start",
+    ""
+   ]
+  ],
+  "shot": 5
+ },
+ {
+  "card": "Dubbele gebaren (30 s per stuk)",
+  "about": "Doe één uitdrukking TWEE KEER, snel, 6 keer, terwijl je naar het midden van het scherm kijkt. Daarna leert de app jouw eigen dubbele: hoe lang de eerste duurt, hoe lang je pauzeert en hoe sterk een snelle tweede wordt, zodat je dubbele gebaren herkend worden.",
+  "items": [
+   [
+    "Welke dubbele",
+    ""
+   ],
+   [
+    "Start",
+    ""
+   ]
+  ],
+  "shot": 6
+ }
+]

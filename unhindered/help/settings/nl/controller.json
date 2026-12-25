@@ -1,0 +1,19 @@
+[
+ {
+  "card": "Je hoofd",
+  "about": "",
+  "items": [
+   [
+    "In de gamesmodus beweegt je hoofd",
+    "de stick die je hoofd beweegt werkt zoals de muis in de gamesmodus: de dode zone, curve en snelheid van de pagina Muis gelden (volledig uitgeslagen = topsnelheid)"
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Knoppen",
+  "about": "Gekoppelde onderdelen zijn gekleurd; een onderdeel licht op zolang het ingedrukt is.",
+  "items": [],
+  "shot": 2
+ }
+]

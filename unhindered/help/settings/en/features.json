@@ -1,0 +1,92 @@
+[
+ {
+  "card": "My abilities",
+  "about": "Set here (or tested by the setup wizard). Not set = everything stays on.",
+  "items": [
+   [
+    "Head: turn left and right",
+    ""
+   ],
+   [
+    "Head: look up and down",
+    ""
+   ],
+   [
+    "Eyebrows: raise them",
+    ""
+   ],
+   [
+    "Mouth: smile, kiss, move it sideways",
+    ""
+   ],
+   [
+    "Eyes: wink one eye",
+    ""
+   ],
+   [
+    "Left hand: show it to the camera and make shapes",
+    ""
+   ],
+   [
+    "Right hand: show it to the camera and make shapes",
+    ""
+   ],
+   [
+    "Make sounds (words, a tongue click, a hum…)",
+    ""
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Unhindered features",
+  "about": "Automatic = on unless you can't do any of what it needs. Off: its page leaves the menu and it does not run (hand gestures off: no hand recognition at all; voice off: the microphone stays closed; the head pointer and face expressions both off: no face tracking at all).",
+  "items": [
+   [
+    "Head moves the pointer",
+    ""
+   ],
+   [
+    "Face expressions",
+    ""
+   ],
+   [
+    "Hand gestures (camera mouse, scrolling, combinations)",
+    ""
+   ],
+   [
+    "Hands to look for",
+    "two lets left- and right-hand gestures work at the same time; each frame takes ~70% longer"
+   ],
+   [
+    "Sound detection (words and noises)",
+    ""
+   ],
+   [
+    "Keyboards phrases (pads)",
+    ""
+   ],
+   [
+    "Printed markers (held up as triggers, or pointing)",
+    ""
+   ],
+   [
+    "Visual aids, dwell click",
+    ""
+   ],
+   [
+    "Reading support (read aloud)",
+    ""
+   ],
+   [
+    "Minigames",
+    ""
+   ],
+   [
+    "Training recordings",
+    ""
+   ]
+  ],
+  "shot": 2
+ }
+]

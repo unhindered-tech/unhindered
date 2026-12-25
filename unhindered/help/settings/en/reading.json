@@ -1,0 +1,199 @@
+[
+ {
+  "card": "Voices",
+  "about": "",
+  "items": [
+   [
+    "Dutch",
+    ""
+   ],
+   [
+    "English",
+    ""
+   ],
+   [
+    "Speed",
+    "1 = normal; lower = slower and clearer"
+   ],
+   [
+    "Say what I type",
+    "in any program: hearing a word helps to notice a wrong one; uses the desktop's accessibility interface (as a screen reader does). Nothing is stored"
+   ],
+   [
+    "Switch voice for sentences in the other language",
+    ""
+   ],
+   [
+    "Spell what is not a word",
+    "typing mistakes, codes and abbreviations such as asdfgh, AB12CD or KLM letter by letter (a voice would otherwise say them as a made-up word); addresses with 'at' and 'dot'"
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Word suggestions",
+  "about": "",
+  "items": [
+   [
+    "Word suggestions while I type, in any program",
+    "a strip with words that start with what you typed (and spelling corrections); click one, or pick it with what you set below, to type the rest of it"
+   ],
+   [
+    "Not in full-screen programs",
+    "games, videos and presentations that fill the screen"
+   ],
+   [
+    "Not in Games mode",
+    ""
+   ],
+   [
+    "Never in",
+    "steam_app_* = games started through Steam, *.exe = Windows programs run through Wine; the ✕ on the suggestions adds the program you type in"
+   ],
+   [
+    "Suggestions in",
+    "automatic: from the last words you typed and the word you are typing; Dutch and English words are ranked together until that is clear"
+   ],
+   [
+    "Suggest the next word",
+    "right after a space: the words that usually come next (\"thank\" → you); the word before also helps rank what you start typing"
+   ],
+   [
+    "Correct misspelled words as I type",
+    "when you finish a word with a space or punctuation and it is clearly misspelled (\"teh\", \"dont\", \"omdta\"), it is replaced, as a phone keyboard does; Backspace right after puts back what you typed (and that word is left alone after). Real words, names and your own words are never changed. Only in programs that tell what is typed"
+   ],
+   [
+    "Learn my own words",
+    "names and words you use, typed at least twice, are suggested too, and words you often use rank higher. Kept only on this computer, never sent. Learned only in programs that tell what is typed (browsers, office programs, editors), never in password fields, terminals or programs that do not"
+   ],
+   [
+    "My words…",
+    "see what was learned, remove words or forget them all"
+   ],
+   [
+    "Show them",
+    "drag them by their ⠿ handle to put them anywhere; a program that does not say where its text cursor is gets them at the bottom"
+   ],
+   [
+    "Text size",
+    ""
+   ],
+   [
+    "How many",
+    ""
+   ],
+   [
+    "Show what picks each suggestion",
+    "the gesture, key or switch set below, in small letters under each word"
+   ],
+   [
+    "Choose with the head",
+    "while suggestions show, one is lit: turn your head right or left to light the next or the one before (the pointer holds still meanwhile); pick it with what you set for \"the lit suggestion\" below"
+   ],
+   [
+    "Head turn per suggestion",
+    "any number of degrees: a small one needs little movement but is harder to hold still on one word"
+   ],
+   [
+    "Pick suggestion 1 with: Not set: set up…",
+    "a gesture, sound, word, key or switch (a key is taken from other programs only while suggestions show)"
+   ],
+   [
+    "Pick suggestion 2 with: Not set: set up…",
+    ""
+   ],
+   [
+    "Pick suggestion 3 with: Not set: set up…",
+    ""
+   ],
+   [
+    "Pick suggestion 4 with: Not set: set up…",
+    ""
+   ],
+   [
+    "Pick suggestion 5 with: Not set: set up…",
+    ""
+   ],
+   [
+    "Pick the lit suggestion with: Not set: set up…",
+    ""
+   ]
+  ],
+  "shot": 2
+ },
+ {
+  "card": "Browsers and code editors",
+  "about": "Word suggestions and saying what you type work in every program. Programs that also show their text to the desktop's accessibility interface get the suggestions right under the text cursor (others: at the bottom of the screen), and only there can reading start from the text cursor. Firefox and most programs do that; Chromium, Chrome, Edge, Brave and programs such as VS Code, Discord and Slack only when started in a special way. This adds that to their menu entry (in your own applications folder; Undo takes it out). It works from the program's next start.",
+  "items": [],
+  "shot": 3
+ },
+ {
+  "card": "Try it",
+  "about": "",
+  "items": [
+   [
+    "Read it with",
+    "a language, or one voice to hear how it sounds. Without a text above, Read says an example sentence"
+   ],
+   [
+    "Read",
+    ""
+   ],
+   [
+    "Spell",
+    ""
+   ],
+   [
+    "Stop",
+    ""
+   ],
+   [
+    "Save as audio…",
+    ""
+   ],
+   [
+    "Check mix-ups",
+    ""
+   ]
+  ],
+  "shot": 4
+ },
+ {
+  "card": "Read the selected text",
+  "about": "A binding with the action 'Read aloud' reads the text you selected in any program; the same gesture again stops. Pick any gesture or a recorded word on the Bindings page. Act sets the language: guessed from the words, or always the one you choose (one gesture for Dutch and another for English, for example).",
+  "items": [
+   [
+    "Add a binding: Read aloud: the selected text (again = stop)",
+    ""
+   ]
+  ],
+  "shot": 5
+ },
+ {
+  "card": "Dictation",
+  "about": "Speak, and the words are written into the program you are in. Start with your gesture or voice command, speak, then the same again: the text appears where you were typing. Offline: the sound stays in memory and is dropped afterwards.",
+  "items": [
+   [
+    "Model",
+    ""
+   ],
+   [
+    "Language",
+    ""
+   ],
+   [
+    "Stops",
+    "by itself once you stop speaking (the sign still stops it sooner); a pause to think needs a longer time"
+   ],
+   [
+    "Dictate",
+    ""
+   ],
+   [
+    "Add a binding: Dictate: start listening (again = write it down)",
+    ""
+   ]
+  ],
+  "shot": 6
+ }
+]

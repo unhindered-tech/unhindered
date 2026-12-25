@@ -1,0 +1,33 @@
+[
+ {
+  "card": "Per programma",
+  "about": "Komt een programma naar voren, dan wordt zijn profiel gebruikt (bv. Anki: kus = toon het antwoord); een programma zonder profiel krijgt je eigen profiel terug. Een profiel dat je zelf kiest blijft tot je van programma wisselt.",
+  "items": [
+   [
+    "Wissel van profiel met het programma dat voor staat",
+    ""
+   ],
+   [
+    "Kiezen…",
+    ""
+   ],
+   [
+    "Nieuwe regel: programma",
+    ""
+   ],
+   [
+    "Nieuwe regel: venstertitel",
+    ""
+   ],
+   [
+    "Nieuwe regel: profiel",
+    ""
+   ],
+   [
+    "+ Toevoegen",
+    ""
+   ]
+  ],
+  "shot": 1
+ }
+]

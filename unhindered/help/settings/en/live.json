@@ -1,0 +1,44 @@
+[
+ {
+  "card": "Not calibrated yet",
+  "about": "Tracking output is off so the pointer does not jump around with rough default ranges. Calibrate once (about a minute): look at 5 marks with your head, End or Space at each.",
+  "items": [
+   [
+    "Calibrate now",
+    ""
+   ],
+   [
+    "Turn on anyway",
+    ""
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Setup",
+  "about": "",
+  "items": [
+   [
+    "Calibrate…",
+    ""
+   ],
+   [
+    "Record (2.5 min)",
+    ""
+   ],
+   [
+    "Fit from latest recording",
+    ""
+   ],
+   [
+    "Open Bindings",
+    ""
+   ],
+   [
+    "Open Camera mouse",
+    ""
+   ]
+  ],
+  "shot": 2
+ }
+]

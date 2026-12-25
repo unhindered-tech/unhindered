@@ -1,0 +1,91 @@
+[
+ {
+  "card": "Een trainingsopname maken",
+  "about": "Opnames van veel gezichten, plekken en camera's laten de gebaren voor iedereen beter werken. Maak er een op de pagina Kaarten of Training; exporteer hem hier en stuur het bestand zelf als je het wilt delen.",
+  "items": [
+   [
+    "Naar Kaarten (gebaren trainen)",
+    ""
+   ],
+   [
+    "De gekozen opnames exporteren…",
+    ""
+   ],
+   [
+    "Vernieuwen",
+    ""
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Feedback en ideeën",
+  "about": "Wat werkt, wat niet, wat je mist: elke opmerking helpt. Neem gerust contact op, maar ik ben niet zo goed in terugschrijven: ik doe mijn best, verwacht alleen geen antwoord binnen een week.",
+  "items": [
+   [
+    "Feedback geven",
+    ""
+   ]
+  ],
+  "shot": 2
+ },
+ {
+  "card": "Iets werkt niet",
+  "about": "Meld het op GitHub, waar anderen het ook zien en kunnen aanvullen wat zij vonden. Maak eerst een rapport op de pagina Algemeen (Rapport maken…): daarin staat welke computer, camera en versies, zonder je naam of iets wat je typte; voeg het toe als je wilt.",
+  "items": [
+   [
+    "Een probleem melden",
+    ""
+   ]
+  ],
+  "shot": 3
+ },
+ {
+  "card": "Code, reviews, testen en vertalingen",
+  "about": "Schrijf code, bekijk code, test de app op je eigen computer en camera en meld wat er misgaat, of vertaal hem naar je eigen taal. Unhindered is vrije software (GPL-3): de broncode staat op GitHub, onder unhindered.tech.",
+  "items": [
+   [
+    "De code op GitHub openen",
+    ""
+   ]
+  ],
+  "shot": 4
+ },
+ {
+  "card": "Doneren",
+  "about": "Geld gaat naar hardware om mee te ontwikkelen en te testen (webcams, oudere en nieuwere computers) en naar de tijd om het te bouwen.",
+  "items": [
+   [
+    "Doneren via Ko-fi",
+    ""
+   ],
+   [
+    "Kopieer het Bitcoin-adres",
+    ""
+   ]
+  ],
+  "shot": 5
+ },
+ {
+  "card": "Oude hardware",
+  "about": "Oude webcams, laptops en computers die rondslingeren zijn nuttig om te testen (een 64-bit computer die Windows 10 of Linux draait, elke webcam). Ze worden veilig gewist, gebruikt om de app te testen, en daarna geschonken aan ziekenhuizen, scholen of andere projecten die de wereld beter proberen te maken. Ze worden nooit verkocht, tenzij je daar uitdrukkelijk toestemming voor geeft: dan gaat het geld als donatie naar Unhindered.",
+  "items": [
+   [
+    "Hardware aanbieden",
+    ""
+   ]
+  ],
+  "shot": 6
+ },
+ {
+  "card": "unhindered.tech",
+  "about": "Nieuws, de nieuwste versie en hoe Unhindered ontstond.",
+  "items": [
+   [
+    "De website openen",
+    ""
+   ]
+  ],
+  "shot": 7
+ }
+]

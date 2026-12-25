@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Unhindered stop
+Comment=Stop the running Unhindered
+Exec=unhindered --stop
+Icon=process-stop
+Terminal=false
+Categories=Game;Utility;

@@ -1,0 +1,92 @@
+[
+ {
+  "card": "Liedjesspel",
+  "about": "Speel een liedje met je gezicht: kies de gebaren en maak elk gebaar als zijn noot de lijn bereikt. Op tijd: de melodie speelt door; gemist: hij valt stil. Hoe laat elk gebaar binnenkomt wordt tijdens het spelen gemeten en eraf gehaald. Er wordt niets opgenomen; de toetsen 1 tot en met 5 werken ook.",
+  "items": [
+   [
+    "Liedje",
+    ""
+   ],
+   [
+    "Snelheid van het liedjesspel",
+    ""
+   ],
+   [
+    "1 Wenkbrauwen optrekken: een baan, verander het gebaar",
+    ""
+   ],
+   [
+    "2 Glimlachen: een baan, verander het gebaar",
+    ""
+   ],
+   [
+    "3 Kus (lippen naar voren): een baan, verander het gebaar",
+    ""
+   ],
+   [
+    "+ Gebaar toevoegen",
+    ""
+   ],
+   [
+    "Spelen",
+    ""
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Pong",
+  "about": "Het hoofd beweegt het batje onderaan (via je kalibratie). 2 minuten, in dit venster.",
+  "items": [
+   [
+    "Spelen",
+    ""
+   ]
+  ],
+  "shot": 2
+ },
+ {
+  "card": "Pong (zijkant)",
+  "about": "Batje aan de zijkant, hoofd op/neer. 2 minuten, in dit venster.",
+  "items": [
+   [
+    "Spelen",
+    ""
+   ]
+  ],
+  "shot": 3
+ },
+ {
+  "card": "Stenen",
+  "about": "Pong met een stenen muur. 3 minuten, in dit venster.",
+  "items": [
+   [
+    "Spelen",
+    ""
+   ]
+  ],
+  "shot": 4
+ },
+ {
+  "card": "Knallen",
+  "about": "Laat doelen knallen door met je hoofd te wijzen en je mond te openen. 1,5 minuut, in dit venster.",
+  "items": [
+   [
+    "Spelen",
+    ""
+   ]
+  ],
+  "shot": 5
+ },
+ {
+  "card": "Gezichtsmaskers",
+  "about": "Een spiegel met een masker dat je gezicht volgt: zonnebril, kat, clown, piraat, feesthoed, neon. Trek je wenkbrauwen op voor het volgende; kus, lach of open je mond. Er wordt niets opgenomen; M zet het masker ook op je vergaderwebcam.",
+  "items": [
+   [
+    "Spelen",
+    ""
+   ]
+  ],
+  "shot": 6
+ }
+]

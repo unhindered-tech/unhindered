@@ -1,0 +1,289 @@
+[
+ {
+  "card": "Language",
+  "about": "",
+  "items": [
+   [
+    "Language",
+    "takes effect after restarting the app (Quit, then start it again)"
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Tracker",
+  "about": "",
+  "items": [
+   [
+    "Camera",
+    ""
+   ],
+   [
+    "Picture",
+    "for a camera mounted upside down or on its side (on a bed or a wheelchair, say): upside down the face is not found at all; on its side it is, but turning your head would read as nodding. The Live page shows the result"
+   ],
+   [
+    "Output",
+    "OpenTrack UDP goes to this computer only (port below)"
+   ],
+   [
+    "UDP port",
+    ""
+   ],
+   [
+    "Change it in Bindings",
+    "On/off key. End switches tracking on and off: a binding (\"On/off key\"), so you can switch it off, give it another key, or add a sound or a gesture that does the same"
+   ],
+   [
+    "Bound keys and switches",
+    "a key or switch bound as a trigger (and the on/off key) is normally kept from the program in front, so it does not also type there. Keeping it makes that program lose the keyboard for a moment at each press, and a screen reader then reads its whole window again; while one runs the key is only watched"
+   ]
+  ],
+  "shot": 2
+ },
+ {
+  "card": "More cameras",
+  "about": "Next to the main camera (above), more cameras can each do one thing: look at your hands (e.g. a camera aimed at a hand on the desk), or see your face from another angle, left or right of the screen, so you can turn your head further. Each one costs computing power; cameras on the same USB port share its bandwidth (a lower resolution or frame rate in Settings helps).",
+  "items": [
+   [
+    "+ Add a camera",
+    ""
+   ],
+   [
+    "Computer",
+    "an old or slow computer: about half the work for the main camera, tracking a little less smooth. Restarts the camera."
+   ],
+   [
+    "Full frame rate in dim light",
+    "webcams such as the Logitech C920 and BRIO halve their frame rate (30 -> 15 a second) in dim light to brighten the picture; ticked, they keep 30 and the picture gets darker. Smoother tracking, quicker gestures. Takes effect when the cameras restart."
+   ],
+   [
+    "A face camera takes over when the main camera loses your face",
+    ""
+   ]
+  ],
+  "shot": 3
+ },
+ {
+  "card": "The app's colours and text",
+  "about": "Bigger text and more space between letters make reading easier for some people; the colour-blind safe colours stay apart for every common kind of colour blindness.",
+  "items": [
+   [
+    "Text size",
+    ""
+   ],
+   [
+    "Letters",
+    "made for low vision: letters that are easy to mix up, such as I l 1 and O 0, look different"
+   ],
+   [
+    "Letter spacing",
+    "word spacing grows along with it"
+   ],
+   [
+    "Look",
+    "the button at the top of the window switches between light and dark"
+   ],
+   [
+    "Colours",
+    "for good / warning / bad and the safe-zone maps"
+   ],
+   [
+    "Help texts",
+    "screen readers still read them with each setting; the Help page (F1) explains every page"
+   ]
+  ],
+  "shot": 4
+ },
+ {
+  "card": "What this computer can run",
+  "about": "Measures the heavy parts here (face tracker, hand gestures, read aloud, dictation, text from the screen, word suggestions) and says what runs well, what needs a lighter setting and what is better switched off. No camera or microphone is used.",
+  "items": [
+   [
+    "Check this computer",
+    ""
+   ],
+   [
+    "Use this advice",
+    ""
+   ]
+  ],
+  "shot": 5
+ },
+ {
+  "card": "App",
+  "about": "",
+  "items": [
+   [
+    "Camera picture in the window",
+    "measured: makes no real difference to the processor (the tracking itself costs the time); off = see the results without your picture"
+   ],
+   [
+    "Start tracking when the app opens",
+    ""
+   ],
+   [
+    "Closing the window keeps tracking (icon in the panel)",
+    ""
+   ],
+   [
+    "Hide the Minigames page",
+    "after the next start of the app"
+   ],
+   [
+    "Start with the computer (hidden in the panel)",
+    "adds Unhindered to your login programs; untick to remove"
+   ],
+   [
+    "Show the introduction",
+    ""
+   ],
+   [
+    "Ask before removing",
+    "a binding, macro, voice command, pad, profile or condition: off = gone at once. Deleting recordings and starting fresh always ask"
+   ],
+   [
+    "Show experimental features",
+    "parts not yet tried enough to rely on, marked Experimental: eye tracking (the loupe that follows your eyes), the setup wizard, gestures not built yet, research recordings. They may change, or not work for you"
+   ]
+  ],
+  "shot": 6
+ },
+ {
+  "card": "Away lock",
+  "about": "Lock the screen when the camera sees no face for a while (you walked away). Works while the tracker runs. Covering your face with a hand counts as away too.",
+  "items": [
+   [
+    "Lock the screen when I am away",
+    "uses the desktop's own lock (cinnamon-screensaver)"
+   ],
+   [
+    "Away for",
+    "no face for this long locks the screen"
+   ]
+  ],
+  "shot": 7
+ },
+ {
+  "card": "Starting by itself",
+  "about": "Recordings, minigames and the eye calibration fill the screen and start by themselves after a countdown, so they work hands-free. Space starts them sooner, Esc stops.",
+  "items": [
+   [
+    "Starts after",
+    ""
+   ]
+  ],
+  "shot": 8
+ },
+ {
+  "card": "Breaks",
+  "about": "Pointing with your head for a long time tires the neck. A short reminder after a while of use (tracking on and your face seen); a pause of two minutes or more starts the count again.",
+  "items": [
+   [
+    "Remind me",
+    ""
+   ]
+  ],
+  "shot": 9
+ },
+ {
+  "card": "Messages",
+  "about": "Unhindered says on screen what it did and what went wrong, also while you work in another program. Warnings can stay in Unhindered's own window instead, so they never cover a presentation, a video call or a game.",
+  "items": [
+   [
+    "Warnings",
+    "in the window they show in a line under the top bar until you close it; what you asked for yourself (listening, reading aloud, copied) is still shown where you are"
+   ],
+   [
+    "Show what I just triggered",
+    "a small block on top of every program: the binding that fired and what it did, and the count while you are counting (Kiss: 2 of 3)"
+   ],
+   [
+    "Where",
+    ""
+   ],
+   [
+    "Its text",
+    ""
+   ],
+   [
+    "Also over full-screen programs",
+    "games, videos and presentations; off: it stays away while one is in front"
+   ],
+   [
+    "Tell my screen reader what I triggered",
+    ""
+   ]
+  ],
+  "shot": 10
+ },
+ {
+  "card": "Webcam for meetings",
+  "about": "While Unhindered uses the camera, Zoom, Teams, Meet and other programs cannot. Unhindered can pass its picture on as a webcam of its own, \"Unhindered camera\": pick that camera in the meeting program.",
+  "items": [
+   [
+    "Pass the camera on to meeting programs",
+    "your own view in the meeting program is mirrored by that program, as with a real camera; others see you the right way round"
+   ],
+   [
+    "the camera picture (a normal webcam)",
+    ""
+   ],
+   [
+    "a black background: only what is drawn below",
+    ""
+   ],
+   [
+    "The face mesh",
+    "the points of your face, connected"
+   ],
+   [
+    "Hands",
+    "each hand's points, connected (the hand recogniser runs while this is on)"
+   ],
+   [
+    "Subtitles: what is recognised",
+    "the gestures, hand shapes and counts that are on now, along the bottom (as on the Test page)"
+   ],
+   [
+    "Face mask (for fun)",
+    "follows your face; a kiss sends hearts, a smile sparkles. Try them all: Minigames > Face masks"
+   ],
+   [
+    "Set up the virtual camera",
+    ""
+   ]
+  ],
+  "shot": 11
+ },
+ {
+  "card": "Problem report",
+  "about": "When something does not work and you want help: a text with the versions, your computer, the cameras, a few settings and the end of the log. You read it first; nothing is sent, you save or copy it and send it yourself. Your home folder and the computer's name are left out, and so are your abilities, recordings and voice commands.",
+  "items": [
+   [
+    "Make a report…",
+    ""
+   ]
+  ],
+  "shot": 12
+ },
+ {
+  "card": "Backups and starting fresh",
+  "about": "A backup keeps everything you set up: settings, profiles, calibration, trained face and eye models, gesture maps, voice commands and pads (recordings are kept apart and are not in it). Start fresh puts it all in a backup and starts as if newly installed. Putting a backup back starts the app again.",
+  "items": [
+   [
+    "Make a backup now",
+    ""
+   ],
+   [
+    "Put a backup back…",
+    ""
+   ],
+   [
+    "Start fresh…",
+    ""
+   ]
+  ],
+  "shot": 13
+ }
+]

@@ -1,0 +1,60 @@
+[
+ {
+  "card": "Aan / uit",
+  "about": "",
+  "items": [
+   [
+    "Stemcommando's aan",
+    "gebruikt de microfoon zolang dit aangevinkt is (en alleen dan); uit = de microfoon wordt niet geopend"
+   ],
+   [
+    "Microfoon kiezen",
+    ""
+   ],
+   [
+    "Woorden accepteren",
+    "hoe dicht een woord bij je opnames moet liggen. Werkt meteen."
+   ],
+   [
+    "Diagnose verzamelen",
+    "zolang aangevinkt wordt elk geluid dat de microfoon opvangt in een map op deze computer geschreven, met wat de app besloot (wel of niet uitgevoerd, en waarom): de kenmerken van het geluid (getallen, geen audiobestand; een ruw geluid zou er in theorie uit terug te maken zijn), de lengte en de luidheid. Om uit te zoeken waarom een woord wel of niet werkte. Vink uit als je klaar bent."
+   ],
+   [
+    "Verzamelde diagnose verwijderen",
+    ""
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Je commando's",
+  "about": "Opnemen: zeg het 5 keer, met een korte pauze ertussen, zoals je het later zult zeggen. Een stille kamer helpt. In koppelingen staan ze als 'Zeg \"...\"'.",
+  "items": [
+   [
+    "5 andere woorden opnemen",
+    ""
+   ],
+   [
+    "Nieuw commando: wat je zegt",
+    ""
+   ],
+   [
+    "Toevoegen en opnemen",
+    ""
+   ],
+   [
+    "Nieuwe opdracht: woorden om te zeggen",
+    ""
+   ],
+   [
+    "Taal van de woorden",
+    ""
+   ],
+   [
+    "Woorden toevoegen",
+    ""
+   ]
+  ],
+  "shot": 2
+ }
+]

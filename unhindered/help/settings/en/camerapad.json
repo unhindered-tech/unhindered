@@ -1,0 +1,119 @@
+[
+ {
+  "card": "What moves the pointer, what clicks",
+  "about": "These are bindings (action 'Move the pointer' and the clicks); change them here or on the Bindings page.",
+  "items": [
+   [
+    "Add a binding: Move the pointer",
+    ""
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Clicking where you point",
+  "about": "For every click, whatever gesture or sound does it (moved here from the mouth settings: any gesture can click).",
+  "items": [
+   [
+    "Pause on click",
+    "the pointer holds still when any click starts"
+   ],
+   [
+    "Drag after",
+    "a binding with 'hold still' pauses the pointer while its gesture forms; turning your head this far moves it again (drag). 0 = never"
+   ]
+  ],
+  "shot": 2
+ },
+ {
+  "card": "Scrolling",
+  "about": "Move a page up and down with your hand, as you would drag it on a phone's touchscreen. Hold up the gesture of a scroll binding (an open hand, unless you chose another) and move that hand up or down: the page follows it. Lower the hand or change the gesture to stop. A face gesture scrolls by turning your head instead. The mouse pointer stays where it is meanwhile. Sideways scrolling is set per binding (its Act column on the Bindings page). This works with the camera mouse switched off too.",
+  "items": [
+   [
+    "Add a binding: Scroll (move up/down)",
+    ""
+   ],
+   [
+    "How the page moves",
+    "With the hand: the page moves as far as your hand does, slow or fast. Keeps scrolling: move the hand up or down from where it started and hold it there; the further away, the faster"
+   ],
+   [
+    "Scroll speed",
+    "how far the page moves for the same hand movement"
+   ],
+   [
+    "Reverse the direction",
+    "the page moves the other way from your hand"
+   ]
+  ],
+  "shot": 3
+ },
+ {
+  "card": "Camera mice",
+  "about": "Like a mouse with different speeds (DPI): each camera mouse has its own speed, steadiness and safe zone. A 'Move the pointer' binding picks one (Bindings page, its Keys column), e.g. pinch = Normal and kiss = Precise: slow and steady with one gesture.",
+  "items": [
+   [
+    "Camerapad",
+    ""
+   ],
+   [
+    "New…",
+    ""
+   ],
+   [
+    "Rename…",
+    ""
+   ],
+   [
+    "Remove",
+    ""
+   ],
+   [
+    "Hand: mode",
+    "absolute: hand top left = pointer top left. relative: moves as far as your hand; let go and do it again to go further. Face gestures always move it relative (with your head)"
+   ],
+   [
+    "Speed (relative)",
+    "1 = hand across the zone / head across your calibrated range = pointer across the screen; lower = like a lower mouse DPI"
+   ],
+   [
+    "Steadiness",
+    "extra smoothing: lower = steadier, a little more lag. 0 = the normal smoothing"
+   ],
+   [
+    "Margin left",
+    "share of the camera view left out (hands)"
+   ],
+   [
+    "Margin right",
+    "share of the camera view left out (hands)"
+   ],
+   [
+    "Margin top",
+    "share of the camera view left out (hands)"
+   ],
+   [
+    "Margin bottom",
+    "share of the camera view left out (hands)"
+   ]
+  ],
+  "shot": 4
+ },
+ {
+  "card": "Settings",
+  "about": "",
+  "items": [
+   [
+    "Grab with a face gesture",
+    "a face gesture (eyebrows, kiss…) takes the pointer once it is steady: steady waits up to 0.4 s, quick up to 0.3 s. Quick also grabs more often during the quick raises of a double"
+   ]
+  ],
+  "shot": 5
+ },
+ {
+  "card": "Safe zone (hands)",
+  "about": "Only the middle of the camera view is used: at the edges and low down the camera cannot see your whole hand. The dashed box below (of the camera mouse chosen above); the circle is where the pointer would go.",
+  "items": [],
+  "shot": 6
+ }
+]

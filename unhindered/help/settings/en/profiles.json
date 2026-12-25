@@ -1,0 +1,33 @@
+[
+ {
+  "card": "Per program",
+  "about": "When a program comes to the front, its profile is used (e.g. Anki: kiss = show the answer); a program without one gets your own profile back. A profile you pick yourself stays until you switch programs.",
+  "items": [
+   [
+    "Switch profile by the program in front",
+    ""
+   ],
+   [
+    "Pick…",
+    ""
+   ],
+   [
+    "New rule: program",
+    ""
+   ],
+   [
+    "New rule: window title",
+    ""
+   ],
+   [
+    "New rule: profile",
+    ""
+   ],
+   [
+    "+ Add",
+    ""
+   ]
+  ],
+  "shot": 1
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "card": "Op jou afgestemd",
+  "about": "Gezichtsgebaren werken veel beter afgestemd op jouw gezicht: neem ze één keer op (Training → Gezichtsgebaren, 2,5 min); de app leert ze dan.",
+  "items": [
+   [
+    "Afstemmen op mijn laatste gezichtsopname",
+    ""
+   ],
+   [
+    "Geen nieuwe uitdrukking boven",
+    "terwijl je hoofd sneller beweegt, begint geen gezichtsgebaar (een dat al aan is blijft aan); 0 = uit. In jouw bewegingstests ging een ontspannen gezicht 0,7% van de tijd af onder 15 °/s en 26% boven 80 °/s"
+   ],
+   [
+    "Elke uitdrukking corrigeren voor een gedraaid hoofd",
+    ""
+   ],
+   [
+    "Beide ogen dicht is geen knipoog",
+    "geleerd bij 'Afstemmen' uit je knipogen en het knipperen in je andere opnames; in een test op opnames die het niet kende telde 83-100% van de momenten met beide ogen dicht niet meer als knipoog, terwijl 70-94% van de echte knipoogbeelden nog wel telde. Vraagt opnieuw afstemmen na 15 oktober"
+   ],
+   [
+    "Hoofdbeweging door gezichtsgebaren terugdraaien",
+    ""
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Gezichtsgebaren: waar elk telt",
+  "about": "Balk = hoe sterk je het nu doet (met een gefit gezichtsmodel: 1 = zo sterk als in je gezichtsopname). Rode stip = waar het begint te tellen (ook de schuifregelaar), bv. lager voor wenkbrauwen die je niet ver wilt optrekken. Oranje stip = waar het weer loslaat als het eenmaal aan is: lager houdt een zwakkere meting vast (een glimlach onder een hoek). Sleep de stippen.",
+  "items": [
+   [
+    "Wenkbrauwen optrekken: telt vanaf",
+    ""
+   ],
+   [
+    "Fronsen: telt vanaf",
+    ""
+   ],
+   [
+    "Kus (lippen naar voren): telt vanaf",
+    ""
+   ],
+   [
+    "Glimlachen: telt vanaf",
+    ""
+   ],
+   [
+    "Links knipogen: telt vanaf",
+    ""
+   ],
+   [
+    "Rechts knipogen: telt vanaf",
+    ""
+   ],
+   [
+    "Mond naar links: telt vanaf",
+    ""
+   ],
+   [
+    "Mond naar rechts: telt vanaf",
+    ""
+   ],
+   [
+    "Laat je boventanden zien: telt vanaf",
+    ""
+   ],
+   [
+    "Eén wenkbrauw omhoog: links: telt vanaf",
+    ""
+   ],
+   [
+    "Eén wenkbrauw omhoog: rechts: telt vanaf",
+    ""
+   ],
+   [
+    "Onderlip omhoog (pruilen): telt vanaf",
+    ""
+   ],
+   [
+    "Lippen naar binnen: telt vanaf",
+    ""
+   ],
+   [
+    "Ogen ver naar links: telt vanaf",
+    ""
+   ],
+   [
+    "Ogen ver naar rechts: telt vanaf",
+    ""
+   ],
+   [
+    "Ogen ver omhoog: telt vanaf",
+    ""
+   ],
+   [
+    "Ogen ver omlaag: telt vanaf",
+    ""
+   ],
+   [
+    "Mond open: telt vanaf",
+    ""
+   ],
+   [
+    "Stilhouden vanaf",
+    "koppelingen met 'stilhouden' pauzeren de aanwijzer vanaf hier"
+   ],
+   [
+    "Hoofdbeweging door de mond terugdraaien",
+    "de mond openen kantelt het hoofd; kalibratie meet dat"
+   ],
+   [
+    "Kliklogboek bijhouden (alleen getallen)",
+    "hoofdhoeken rond elke mondopening, voor unhindered --learn-clicks"
+   ]
+  ],
+  "shot": 2
+ },
+ {
+  "card": "Tellen achter elkaar",
+  "about": "Elk gebaar dat je snel opnieuw doet telt door (Glimlach ×2, ×3 …); koppelingen kunnen 'twee keer', '3 keer' enzovoort gebruiken. Ook voor handgebaren. Het aantal telt precies: met alleen 'twee keer' ingesteld doet 3 keer niets. Daarom wacht de app de pauze hieronder af voordat er iets gebeurt.",
+  "items": [
+   [
+    "Hetzelfde gebaar als het terug is binnen",
+    "een gebaar dat korter dan dit weg is en terugkomt is nog hetzelfde (een glimlach die even wegvalt blijft ×1). Hoger: minder per ongeluk ×2; lager: snellere herhalingen tellen mee (bij een snelle dubbele kus ontspannen de lippen ongeveer 0,07 s)"
+   ]
+  ],
+  "shot": 3
+ },
+ {
+  "card": "Welke uitdrukkingen tegelijk aan mogen",
+  "about": "Zonder regel kunnen twee uitdrukkingen tegelijk aan zijn (bv. wenkbrauwen + mond open). Voeg een regel toe waar de ene op de andere lijkt: 'wint van' negeert de tweede zolang de eerste aan is; 'of (de sterkste)' houdt alleen de sterkste; 'of (geen van beide als ongeveer gelijk)' laat ook beide vallen als ze ongeveer gelijk zijn (knipperen sluit beide ogen: geen knipoog).",
+  "items": [
+   [
+    "Verwijderen",
+    ""
+   ],
+   [
+    "Nieuwe regel: eerste uitdrukking",
+    ""
+   ],
+   [
+    "Nieuwe regel: hoe",
+    ""
+   ],
+   [
+    "Nieuwe regel: tweede uitdrukking",
+    ""
+   ],
+   [
+    "Regel toevoegen",
+    ""
+   ],
+   [
+    "Standaard",
+    ""
+   ]
+  ],
+  "shot": 4
+ }
+]

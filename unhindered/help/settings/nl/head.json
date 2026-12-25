@@ -1,0 +1,52 @@
+[
+ {
+  "card": "Kalibratie",
+  "about": "Hoe ver je prettig kunt draaien en knikken: dat bereik dekt dan het scherm. Elke nieuwe kalibratie bewaart de vorige; terugzetten wisselt ze weer om.",
+  "items": [
+   [
+    "Hoofdbeweging kalibreren…",
+    ""
+   ],
+   [
+    "De vorige kalibratie terugzetten",
+    ""
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Hoofdbeweging",
+  "about": "Wat de camera van je hoofd leest. Hoe de aanwijzer daarna beweegt (de modus, snelheid, rust, omdraaien) staat op de pagina Muis.",
+  "items": [
+   [
+    "Links/rechts draaien (yaw)",
+    ""
+   ],
+   [
+    "Op/neer kijken (pitch)",
+    ""
+   ],
+   [
+    "Nodige kanteling",
+    "hoe ver kantelen voor 'Hoofd naar links/rechts kantelen'"
+   ],
+   [
+    "Kantelen beweegt de aanwijzer niet",
+    "kantelen draait het hoofd ook een beetje; kalibratie meet dat"
+   ],
+   [
+    "Ogen op/neer bewegen de aanwijzer niet",
+    "alleen met je ogen op/neer kijken verschuift de gemeten hoofdknik; dit haalt dat weg"
+   ],
+   [
+    "Oogcorrectie",
+    "hoeveel; gemeten 2,2-3,6 bij jou"
+   ],
+   [
+    "Afvlakken uit (diagnose)",
+    "ruwe hoofdbeweging direct naar de aanwijzer: schokkerig"
+   ]
+  ],
+  "shot": 2
+ }
+]

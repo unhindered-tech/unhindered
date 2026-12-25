@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Unhindered
+Comment=Webcam head and hand tracking as a mouse (local only): live view, settings, bindings, tests
+Exec=unhindered
+Icon=unhindered
+Terminal=false
+Categories=Game;Utility;

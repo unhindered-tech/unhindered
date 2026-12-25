@@ -1,0 +1,32 @@
+[
+ {
+  "card": "Modus",
+  "about": "",
+  "items": [
+   [
+    "Modus",
+    "Alleen gebaren: het hoofd beweegt de aanwijzer niet; een cameramuis of je eigen muis wel. Je koppelingen werken in elke modus."
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Aanwijzer",
+  "about": "",
+  "items": [
+   [
+    "Links/rechts omdraaien",
+    ""
+   ],
+   [
+    "Op/neer omdraaien",
+    ""
+   ],
+   [
+    "Typpauze",
+    "de aanwijzer blijft zo lang stil na de laatste toets (0 = alleen zolang een toets ingedrukt is; per stand uit te zetten)"
+   ]
+  ],
+  "shot": 2
+ }
+]

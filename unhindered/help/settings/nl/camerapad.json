@@ -1,0 +1,119 @@
+[
+ {
+  "card": "Wat de aanwijzer beweegt, wat klikt",
+  "about": "Dit zijn koppelingen (actie 'Aanwijzer bewegen' en de klikken); wijzig ze hier of op de pagina Koppelingen.",
+  "items": [
+   [
+    "+ Koppeling toevoegen: Aanwijzer bewegen",
+    ""
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Klikken waar je wijst",
+  "about": "Voor elke klik, welk gebaar of geluid hem ook doet (hierheen verplaatst van de mondinstellingen: elk gebaar kan klikken).",
+  "items": [
+   [
+    "Pauze bij klikken",
+    "de aanwijzer staat stil zodra een klik begint"
+   ],
+   [
+    "Slepen na",
+    "een koppeling met 'stilhouden' houdt de aanwijzer stil terwijl het gebaar zich vormt; zo ver je hoofd draaien beweegt hem weer (slepen). 0 = nooit"
+   ]
+  ],
+  "shot": 2
+ },
+ {
+  "card": "Scrollen",
+  "about": "Beweeg een pagina omhoog en omlaag met je hand, zoals je hem op het touchscreen van een telefoon versleept. Houd het gebaar van een scrollkoppeling omhoog (een open hand, tenzij je een ander koos) en beweeg die hand omhoog of omlaag: de pagina volgt. Laat je hand zakken of verander het gebaar om te stoppen. Een gezichtsgebaar scrolt in plaats daarvan door je hoofd te draaien. De muisaanwijzer blijft intussen staan. Zijwaarts scrollen stel je per koppeling in (de kolom Hoe op de pagina Koppelingen). Dit werkt ook met de cameramuis uit.",
+  "items": [
+   [
+    "+ Koppeling toevoegen: Scrollen (op/neer bewegen)",
+    ""
+   ],
+   [
+    "Hoe de pagina beweegt",
+    "Met de hand: de pagina beweegt even ver als je hand, langzaam of snel. Blijft scrollen: beweeg je hand omhoog of omlaag vanaf waar hij begon en houd hem daar; hoe verder weg, hoe sneller"
+   ],
+   [
+    "Scrollsnelheid",
+    "hoe ver de pagina beweegt bij dezelfde handbeweging"
+   ],
+   [
+    "Richting omdraaien",
+    "de pagina beweegt de andere kant op dan je hand"
+   ]
+  ],
+  "shot": 3
+ },
+ {
+  "card": "Cameramuizen",
+  "about": "Zoals een muis met verschillende snelheden (DPI): elke cameramuis heeft zijn eigen snelheid, stabiliteit en veilige zone. Een koppeling 'De aanwijzer bewegen' kiest er een (pagina Koppelingen, de kolom Toetsen), bv. knijpen = Normaal en kus = Precise: langzaam en stabiel met één gebaar.",
+  "items": [
+   [
+    "Camerapad",
+    ""
+   ],
+   [
+    "Nieuw…",
+    ""
+   ],
+   [
+    "Hernoemen…",
+    ""
+   ],
+   [
+    "Verwijderen",
+    ""
+   ],
+   [
+    "Hand: modus",
+    "absoluut: hand linksboven = aanwijzer linksboven. relatief: beweegt zo ver als je hand; laat los en doe het opnieuw om verder te gaan. Gezichtsgebaren bewegen hem altijd relatief (met je hoofd)"
+   ],
+   [
+    "Snelheid (relatief)",
+    "1 = hand over de hele zone / hoofd over je gekalibreerde bereik = aanwijzer over het hele scherm; lager = zoals een lagere muis-DPI"
+   ],
+   [
+    "Stabiliteit",
+    "extra afvlakking: lager = stabieler, iets meer vertraging. 0 = de normale afvlakking"
+   ],
+   [
+    "Marge links",
+    "deel van het camerabeeld dat niet meetelt (handen)"
+   ],
+   [
+    "Marge rechts",
+    "deel van het camerabeeld dat niet meetelt (handen)"
+   ],
+   [
+    "Marge boven",
+    "deel van het camerabeeld dat niet meetelt (handen)"
+   ],
+   [
+    "Marge onder",
+    "deel van het camerabeeld dat niet meetelt (handen)"
+   ]
+  ],
+  "shot": 4
+ },
+ {
+  "card": "Instellingen",
+  "about": "",
+  "items": [
+   [
+    "Pakken met een gezichtsgebaar",
+    "een gezichtsgebaar (wenkbrauwen, kus…) pakt de aanwijzer zodra het stabiel is: rustig wacht tot 0,4 s, snel tot 0,3 s. Snel pakt ook vaker tijdens het snelle optrekken van een dubbel gebaar"
+   ]
+  ],
+  "shot": 5
+ },
+ {
+  "card": "Veilige zone (handen)",
+  "about": "Alleen het midden van het camerabeeld wordt gebruikt: aan de randen en laag kan de camera je hele hand niet zien. Het gestippelde vak hieronder (van de cameramuis die hierboven gekozen is); de cirkel is waar de aanwijzer heen zou gaan.",
+  "items": [],
+  "shot": 6
+ }
+]

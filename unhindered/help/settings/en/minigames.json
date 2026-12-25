@@ -1,0 +1,92 @@
+[
+ {
+  "card": "Song game",
+  "about": "Play a song with your face: pick the gestures, and make each one when its note reaches the line. In time, the melody plays on; missed, it falls silent. The measured delay of each gesture is taken off while you play. Nothing is recorded; keys 1 to 5 work too.",
+  "items": [
+   [
+    "Song",
+    ""
+   ],
+   [
+    "Speed of the song game",
+    ""
+   ],
+   [
+    "1 Raise eyebrows: a lane, change its gesture",
+    ""
+   ],
+   [
+    "2 Smile: a lane, change its gesture",
+    ""
+   ],
+   [
+    "3 Kiss (lips forward): a lane, change its gesture",
+    ""
+   ],
+   [
+    "+ Add a gesture",
+    ""
+   ],
+   [
+    "Play",
+    ""
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Pong",
+  "about": "Head moves the paddle at the bottom (through your calibration). 2 minutes, in this window.",
+  "items": [
+   [
+    "Play",
+    ""
+   ]
+  ],
+  "shot": 2
+ },
+ {
+  "card": "Pong (side)",
+  "about": "Paddle on the side, head up/down. 2 minutes, in this window.",
+  "items": [
+   [
+    "Play",
+    ""
+   ]
+  ],
+  "shot": 3
+ },
+ {
+  "card": "Bricks",
+  "about": "Pong with a brick wall. 3 minutes, in this window.",
+  "items": [
+   [
+    "Play",
+    ""
+   ]
+  ],
+  "shot": 4
+ },
+ {
+  "card": "Pop",
+  "about": "Pop targets by pointing with your head and opening your mouth. 1.5 minutes, in this window.",
+  "items": [
+   [
+    "Play",
+    ""
+   ]
+  ],
+  "shot": 5
+ },
+ {
+  "card": "Face masks",
+  "about": "A mirror with a mask that follows your face: sunglasses, cat, clown, pirate, party hat, neon. Raise your eyebrows for the next one; kiss, smile or open your mouth. Nothing is recorded; M puts the mask on your meeting webcam too.",
+  "items": [
+   [
+    "Play",
+    ""
+   ]
+  ],
+  "shot": 6
+ }
+]

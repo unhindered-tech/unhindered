@@ -1,0 +1,91 @@
+[
+ {
+  "card": "Make a training recording",
+  "about": "Recordings of many faces, places and cameras make the gestures work better for everyone. Make one on the Maps or Training page; then export it here and send the file yourself if you want to share it.",
+  "items": [
+   [
+    "Go to Maps (train gestures)",
+    ""
+   ],
+   [
+    "Export the selected recordings…",
+    ""
+   ],
+   [
+    "Refresh",
+    ""
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Feedback and suggestions",
+  "about": "What works, what doesn't, what you miss: every remark helps. Feel free to reach out, but I am not great at writing back: I will try, just don't expect an answer within a week.",
+  "items": [
+   [
+    "Give feedback",
+    ""
+   ]
+  ],
+  "shot": 2
+ },
+ {
+  "card": "Something does not work",
+  "about": "Report it on GitHub, where others can see it too and add what they found. Make a report on the General page first (Make a report…): it says which computer, camera and versions, without your name or anything you typed; add it if you like.",
+  "items": [
+   [
+    "Report a problem",
+    ""
+   ]
+  ],
+  "shot": 3
+ },
+ {
+  "card": "Code, reviews, testing and translations",
+  "about": "Write code, review it, test the app on your own computer and camera and report what breaks, or translate it into your language. Unhindered is free software (GPL-3): the source code is on GitHub, under unhindered.tech.",
+  "items": [
+   [
+    "Open the code on GitHub",
+    ""
+   ]
+  ],
+  "shot": 4
+ },
+ {
+  "card": "Donate",
+  "about": "Money goes into hardware to develop and test with (webcams, older and newer computers) and into the time to build it.",
+  "items": [
+   [
+    "Donate on Ko-fi",
+    ""
+   ],
+   [
+    "Copy the Bitcoin address",
+    ""
+   ]
+  ],
+  "shot": 5
+ },
+ {
+  "card": "Old hardware",
+  "about": "Old webcams, laptops and computers lying around are useful for testing (a 64-bit computer that runs Windows 10 or Linux, any webcam). They are securely wiped, used to test the app, and afterwards donated to hospitals, schools or other projects that try to improve the world. It is never sold, unless you explicitly allow it: then the money goes to Unhindered as a donation.",
+  "items": [
+   [
+    "Offer hardware",
+    ""
+   ]
+  ],
+  "shot": 6
+ },
+ {
+  "card": "unhindered.tech",
+  "about": "News, the latest version and how Unhindered came to be.",
+  "items": [
+   [
+    "Open the website",
+    ""
+   ]
+  ],
+  "shot": 7
+ }
+]

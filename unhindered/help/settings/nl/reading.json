@@ -1,0 +1,199 @@
+[
+ {
+  "card": "Stemmen",
+  "about": "",
+  "items": [
+   [
+    "Nederlands",
+    ""
+   ],
+   [
+    "Engels",
+    ""
+   ],
+   [
+    "Snelheid",
+    "1 = normaal; lager = langzamer en duidelijker"
+   ],
+   [
+    "Zeg wat ik typ",
+    "in elk programma: een woord horen helpt een fout op te merken; gebruikt de toegankelijkheidskoppeling van het bureaublad (zoals een schermlezer). Er wordt niets bewaard"
+   ],
+   [
+    "Wissel van stem bij zinnen in de andere taal",
+    "een Engelse zin in een Nederlandse tekst wordt door de Engelse stem gelezen (en andersom); één vreemd woord in een zin laat hem niet wisselen"
+   ],
+   [
+    "Spel wat geen woord is",
+    "tikfouten, codes en afkortingen zoals asdfgh, AB12CD of KLM letter voor letter (een stem zou ze anders als een verzonnen woord uitspreken); adressen met 'apenstaartje' en 'punt'"
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Woordvoorspelling",
+  "about": "",
+  "items": [
+   [
+    "Woordsuggesties terwijl ik typ, in elk programma",
+    ""
+   ],
+   [
+    "Niet in programma's op volledig scherm",
+    "games, video's en presentaties die het hele scherm vullen"
+   ],
+   [
+    "Niet in de gamesmodus",
+    ""
+   ],
+   [
+    "Nooit in",
+    "steam_app_* = games gestart via Steam, *.exe = Windows-programma's via Wine; het ✕ bij de suggesties voegt het programma toe waarin je typt"
+   ],
+   [
+    "Suggesties in",
+    "automatisch: uit de laatste woorden die je typte en het woord dat je nu typt; Nederlandse en Engelse woorden worden samen gerangschikt tot dat duidelijk is"
+   ],
+   [
+    "Het volgende woord voorstellen",
+    "direct na een spatie: de woorden die meestal volgen (\"ik\" → heb); het woord ervoor helpt ook bij wat je begint te typen"
+   ],
+   [
+    "Verkeerd gespelde woorden verbeteren terwijl ik typ",
+    ""
+   ],
+   [
+    "Mijn eigen woorden leren",
+    "namen en woorden die je gebruikt, minstens twee keer getypt, worden ook voorgesteld, en woorden die je vaak gebruikt komen hoger. Alleen op deze computer bewaard, nooit verstuurd. Alleen geleerd in programma's die vertellen wat er getypt wordt (browsers, kantoorprogramma's, editors), nooit in wachtwoordvelden, terminals of programma's die dat niet doen"
+   ],
+   [
+    "Mijn woorden…",
+    "bekijk wat er geleerd is, verwijder woorden of vergeet ze allemaal"
+   ],
+   [
+    "Toon ze",
+    "sleep ze aan hun ⠿-greep om ze ergens neer te zetten; een programma dat niet zegt waar zijn tekstcursor staat, krijgt ze onderaan"
+   ],
+   [
+    "Tekstgrootte",
+    ""
+   ],
+   [
+    "Hoeveel",
+    ""
+   ],
+   [
+    "Laten zien wat elk voorstel kiest",
+    "het gebaar, de toets of de schakelaar die hieronder is ingesteld, in kleine letters onder elk woord"
+   ],
+   [
+    "Kiezen met het hoofd",
+    "terwijl er suggesties staan, licht er een op: draai je hoofd naar rechts of links om de volgende of de vorige op te laten lichten (de aanwijzer staat zolang stil); kies hem met wat je hieronder instelt voor \"de opgelichte suggestie\""
+   ],
+   [
+    "Hoofddraai per suggestie",
+    "elk aantal graden: een klein aantal vraagt weinig beweging, maar het is lastiger om op één woord stil te blijven"
+   ],
+   [
+    "Suggestie 1 kiezen met: Niet ingesteld: instellen…",
+    "een gebaar, geluid, woord, toets of schakelaar (een toets wordt alleen van andere programma's overgenomen terwijl er suggesties staan)"
+   ],
+   [
+    "Suggestie 2 kiezen met: Niet ingesteld: instellen…",
+    ""
+   ],
+   [
+    "Suggestie 3 kiezen met: Niet ingesteld: instellen…",
+    ""
+   ],
+   [
+    "Suggestie 4 kiezen met: Niet ingesteld: instellen…",
+    ""
+   ],
+   [
+    "Suggestie 5 kiezen met: Niet ingesteld: instellen…",
+    ""
+   ],
+   [
+    "De opgelichte suggestie kiezen met: Niet ingesteld: instellen…",
+    ""
+   ]
+  ],
+  "shot": 2
+ },
+ {
+  "card": "Browsers en code-editors",
+  "about": "Woordsuggesties en zeggen wat je typt werken in elk programma. Programma's die hun tekst ook aan de toegankelijkheidskoppeling van het bureaublad laten zien, krijgen de suggesties direct onder de tekstcursor (andere: onderaan het scherm), en alleen daar kan voorlezen bij de tekstcursor beginnen. Firefox en de meeste programma's doen dat; Chromium, Chrome, Edge, Brave en programma's zoals VS Code, Discord en Slack alleen als ze op een speciale manier gestart worden. Dit voegt dat toe aan hun menu-item (in je eigen map met programma's; Ongedaan maken haalt het weg). Het werkt vanaf de volgende keer dat het programma start.",
+  "items": [],
+  "shot": 3
+ },
+ {
+  "card": "Probeer het",
+  "about": "",
+  "items": [
+   [
+    "Voorlezen met",
+    "een taal, of één stem om te horen hoe die klinkt. Zonder tekst hierboven leest Voorlezen een voorbeeldzin voor"
+   ],
+   [
+    "Voorlezen",
+    ""
+   ],
+   [
+    "Spellen",
+    ""
+   ],
+   [
+    "Stop",
+    ""
+   ],
+   [
+    "Opslaan als geluid…",
+    ""
+   ],
+   [
+    "Verwarringen nakijken",
+    ""
+   ]
+  ],
+  "shot": 4
+ },
+ {
+  "card": "De geselecteerde tekst voorlezen",
+  "about": "Een koppeling met de actie 'Voorlezen' leest de tekst voor die je in een willekeurig programma hebt geselecteerd; hetzelfde gebaar nog eens stopt. Kies een gebaar of een opgenomen woord op de pagina Koppelingen. Bij Hoe stel je de taal in: geraden uit de woorden, of altijd de taal die je kiest (bijvoorbeeld één gebaar voor Nederlands en een ander voor Engels).",
+  "items": [
+   [
+    "+ Koppeling toevoegen: Voorlezen: de geselecteerde tekst (nog eens = stoppen)",
+    ""
+   ]
+  ],
+  "shot": 5
+ },
+ {
+  "card": "Dicteren",
+  "about": "Spreek, en de woorden worden geschreven in het programma waarin je bent. Begin met je gebaar of spraakopdracht, spreek, en doe dan hetzelfde nog eens: de tekst verschijnt waar je aan het typen was. Offline: het geluid blijft in het geheugen en wordt daarna weggegooid.",
+  "items": [
+   [
+    "Model",
+    ""
+   ],
+   [
+    "Taal",
+    ""
+   ],
+   [
+    "Stopt",
+    "vanzelf zodra je stopt met praten (het teken stopt het nog steeds eerder); een denkpauze vraagt een langere tijd"
+   ],
+   [
+    "Dicteren",
+    ""
+   ],
+   [
+    "+ Koppeling toevoegen: Dicteren: begin met luisteren (nog eens = opschrijven)",
+    ""
+   ]
+  ],
+  "shot": 6
+ }
+]

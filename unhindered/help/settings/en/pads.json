@@ -1,0 +1,158 @@
+[
+ {
+  "card": "Pad",
+  "about": "",
+  "items": [
+   [
+    "Pad",
+    ""
+   ],
+   [
+    "Preview",
+    ""
+   ],
+   [
+    "New",
+    ""
+   ],
+   [
+    "Copy",
+    ""
+   ],
+   [
+    "Delete",
+    ""
+   ],
+   [
+    "Reset to built-in",
+    ""
+   ],
+   [
+    "Bind: eyebrows twice opens it",
+    ""
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "On the screen",
+  "about": "For every pad. Drag an open pad by the ⠿ line at its top to put it anywhere.",
+  "items": [
+   [
+    "Show pads",
+    ""
+   ]
+  ],
+  "shot": 2
+ },
+ {
+  "card": "Settings",
+  "about": "",
+  "items": [
+   [
+    "Columns",
+    ""
+   ],
+   [
+    "Rows",
+    ""
+   ],
+   [
+    "Pace",
+    "careful: a gesture must be seen for a moment (3 camera frames) before it types, and when the same gesture twice does something else, a single one waits 0.7 s for a second. Fast: it types after 2 frames, at once, and undoes the letter if a second one follows"
+   ],
+   [
+    "Says phrases in",
+    "the voice for its say: options (a short word like Ja or Hallo cannot be told apart by itself)"
+   ],
+   [
+    "A cell is picked by",
+    "scanning: for one reliable movement. Your option gesture (any of them) picks the lit row, then the lit cell, then (a cell with several options, like abc) the lit option; held longer it does the held choice (a capital)"
+   ],
+   [
+    "Fill the whole screen",
+    ""
+   ],
+   [
+    "Size",
+    "the cells and their letters, as a share of the normal size (1.5 = half as big again)"
+   ],
+   [
+    "Opacity",
+    "lower: what is under the pad shows through (the text you type in, when the pad is over it)"
+   ],
+   [
+    "Hold times",
+    "seconds, e.g. 0.8 (held = the alternate) or 0.5, 1, 1.5 (a different thing per hold time; write them in a cell as a|A|…)"
+   ],
+   [
+    "Held = capital letter (for options without |)",
+    ""
+   ],
+   [
+    "Say each typed word aloud",
+    ""
+   ],
+   [
+    "Head movement",
+    "how far you turn your head to cross the whole pad: 1 = your calibrated range (like the screen); more = bigger movements, easier to aim; less = small movements"
+   ],
+   [
+    "Steadiness",
+    "smooths a shaky head: the outlined cell follows your head over about this time, so a tremor does not make it flicker between two cells (0 = at once; try 0.2-0.3 s)"
+   ],
+   [
+    "Stay on a cell",
+    "how far past a cell's border you must go before the next cell is outlined, as a share of a cell (0.25 = a quarter cell): higher holds the cell while you make the gesture, lower switches sooner"
+   ],
+   [
+    "Options per cell",
+    "one option gesture each"
+   ],
+   [
+    "Option 1 gesture: Wink left eye",
+    ""
+   ],
+   [
+    "Option 2 gesture: Raise eyebrows",
+    ""
+   ],
+   [
+    "Option 3 gesture: Wink right eye",
+    ""
+   ],
+   [
+    "Option 4 gesture: Kiss (lips forward)",
+    ""
+   ]
+  ],
+  "shot": 3
+ },
+ {
+  "card": "Cells",
+  "about": "Click a cell to change it: what it does, how wide and tall it is (a long row of word suggestions), or a line showing what you typed. An option is: one character (a; held: A), or anything a binding can do, picked with Do (a mouse button, keys, text, words to say aloud, another pad, a program ...). Empty = nothing.",
+  "items": [
+   [
+    "+ Row at the top",
+    ""
+   ],
+   [
+    "+ Row at the bottom",
+    ""
+   ],
+   [
+    "+ Column at the left",
+    ""
+   ],
+   [
+    "+ Column at the right",
+    ""
+   ],
+   [
+    "Change the cell…",
+    ""
+   ]
+  ],
+  "shot": 4
+ }
+]

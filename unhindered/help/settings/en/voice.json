@@ -1,0 +1,60 @@
+[
+ {
+  "card": "On / off",
+  "about": "",
+  "items": [
+   [
+    "Voice commands on",
+    "uses the microphone while ticked (and only then); off = the microphone is not opened"
+   ],
+   [
+    "Choose a microphone",
+    ""
+   ],
+   [
+    "Accepting words",
+    "how close a word must be to your recordings. Changes at once."
+   ],
+   [
+    "Collect diagnostics",
+    "while ticked, every sound the microphone picks up is written to a folder on this computer with what the app decided (fired or not, and why): the sound's features (numbers, no audio file; a rough sound could in theory be rebuilt from them), its length and loudness. For finding out why a word did or did not fire. Untick when done."
+   ],
+   [
+    "Delete collected diagnostics",
+    ""
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Your commands",
+  "about": "Record: say it 5 times, with a short pause in between, as you will say it later. Quiet room helps. In bindings they appear as 'Say \"...\"'.",
+  "items": [
+   [
+    "Record 5 other words",
+    ""
+   ],
+   [
+    "New command: what you say",
+    ""
+   ],
+   [
+    "Add and record",
+    ""
+   ],
+   [
+    "New command: words to say",
+    ""
+   ],
+   [
+    "Language of the words",
+    ""
+   ],
+   [
+    "Add words",
+    ""
+   ]
+  ],
+  "shot": 2
+ }
+]

@@ -1,0 +1,61 @@
+<html><head><meta charset="utf-8">
+<style>h1 { font-size: x-large; } h2 { font-size: large; margin-top: 22px; } p { margin-bottom: 8px; } td { padding: 5px 10px 5px 0; vertical-align: top; } li { margin-bottom: 4px; }</style>
+</head><body>
+<h1>General</h1>
+<p>Settings for the whole app, the same in every profile: the camera, the language, how the app looks, starting with the computer, and what to do when something goes wrong.</p>
+<p>If something does not work, Make a report gives a text to send with your question: you read it first, and nothing is sent by the app itself.</p>
+<h2>The page at a glance</h2>
+<table cellspacing="0"><tr><td><img src="../shots/en/dark/general.png" alt="The General page"></td><td><p>The numbers match the parts below; click one to go there.</p><ol><li><a href="#part1">Language</a></li><li><a href="#part2">Tracker</a></li><li><a href="#part3">More cameras</a></li><li><a href="#part4">The app's colours and text</a></li><li><a href="#part5">What this computer can run</a></li><li><a href="#part6">App</a></li><li><a href="#part7">Away lock</a></li><li><a href="#part8">Starting by itself</a></li><li><a href="#part9">Breaks</a></li><li><a href="#part10">Messages</a></li><li><a href="#part11">Webcam for meetings</a></li><li><a href="#part12">Problem report</a></li><li><a href="#part13">Backups and starting fresh</a></li></ol></td></tr></table>
+<h2><a name="part1"></a>1. Language</h2>
+<p><img src="../shots/en/dark/general-1.png" alt="Language"></p>
+<table width="100%" cellspacing="0"><tr><td width="34%">Language</td><td>Takes effect after restarting the app (Quit, then start it again)</td></tr></table><br>
+<h2><a name="part2"></a>2. Tracker</h2>
+<p><img src="../shots/en/dark/general-2.png" alt="Tracker"></p>
+<table width="100%" cellspacing="0"><tr><td width="34%">Camera</td><td></td></tr><tr><td width="34%">Picture</td><td>For a camera mounted upside down or on its side (on a bed or a wheelchair, say): upside down the face is not found at all; on its side it is, but turning your head would read as nodding. The Live page shows the result</td></tr><tr><td width="34%">Output</td><td>OpenTrack UDP goes to this computer only (port below)</td></tr><tr><td width="34%">UDP port</td><td></td></tr><tr><td width="34%">Change it in Bindings</td><td>On/off key. End switches tracking on and off: a binding ("On/off key"), so you can switch it off, give it another key, or add a sound or a gesture that does the same</td></tr><tr><td width="34%">Bound keys and switches</td><td>A key or switch bound as a trigger (and the on/off key) is normally kept from the program in front, so it does not also type there. Keeping it makes that program lose the keyboard for a moment at each press, and a screen reader then reads its whole window again; while one runs the key is only watched</td></tr></table><br>
+<h2><a name="part3"></a>3. More cameras</h2>
+<p>Next to the main camera (above), more cameras can each do one thing: look at your hands (e.g. a camera aimed at a hand on the desk), or see your face from another angle, left or right of the screen, so you can turn your head further. Each one costs computing power; cameras on the same USB port share its bandwidth (a lower resolution or frame rate in Settings helps).</p>
+<p><img src="../shots/en/dark/general-3.png" alt="More cameras"></p>
+<table width="100%" cellspacing="0"><tr><td width="34%">+ Add a camera</td><td></td></tr><tr><td width="34%">Computer</td><td>An old or slow computer: about half the work for the main camera, tracking a little less smooth. Restarts the camera.</td></tr><tr><td width="34%">Full frame rate in dim light</td><td>Webcams such as the Logitech C920 and BRIO halve their frame rate (30 -&gt; 15 a second) in dim light to brighten the picture; ticked, they keep 30 and the picture gets darker. Smoother tracking, quicker gestures. Takes effect when the cameras restart.</td></tr><tr><td width="34%">A face camera takes over when the main camera loses your face</td><td></td></tr></table><br>
+<h2><a name="part4"></a>4. The app's colours and text</h2>
+<p>Bigger text and more space between letters make reading easier for some people; the colour-blind safe colours stay apart for every common kind of colour blindness.</p>
+<p><img src="../shots/en/dark/general-4.png" alt="The app's colours and text"></p>
+<table width="100%" cellspacing="0"><tr><td width="34%">Text size</td><td></td></tr><tr><td width="34%">Letters</td><td>Made for low vision: letters that are easy to mix up, such as I l 1 and O 0, look different</td></tr><tr><td width="34%">Letter spacing</td><td>Word spacing grows along with it</td></tr><tr><td width="34%">Look</td><td>The button at the top of the window switches between light and dark</td></tr><tr><td width="34%">Colours</td><td>For good / warning / bad and the safe-zone maps</td></tr><tr><td width="34%">Help texts</td><td>Screen readers still read them with each setting; the Help page (F1) explains every page</td></tr></table><br>
+<h2><a name="part5"></a>5. What this computer can run</h2>
+<p>Measures the heavy parts here (face tracker, hand gestures, read aloud, dictation, text from the screen, word suggestions) and says what runs well, what needs a lighter setting and what is better switched off. No camera or microphone is used.</p>
+<p><img src="../shots/en/dark/general-5.png" alt="What this computer can run"></p>
+<table width="100%" cellspacing="0"><tr><td width="34%">Check this computer</td><td></td></tr><tr><td width="34%">Use this advice</td><td></td></tr></table><br>
+<h2><a name="part6"></a>6. App</h2>
+<p><img src="../shots/en/dark/general-6.png" alt="App"></p>
+<table width="100%" cellspacing="0"><tr><td width="34%">Camera picture in the window</td><td>Measured: makes no real difference to the processor (the tracking itself costs the time); off = see the results without your picture</td></tr><tr><td width="34%">Start tracking when the app opens</td><td></td></tr><tr><td width="34%">Closing the window keeps tracking (icon in the panel)</td><td></td></tr><tr><td width="34%">Hide the Minigames page</td><td>After the next start of the app</td></tr><tr><td width="34%">Start with the computer (hidden in the panel)</td><td>Adds Unhindered to your login programs; untick to remove</td></tr><tr><td width="34%">Show the introduction</td><td></td></tr><tr><td width="34%">Ask before removing</td><td>A binding, macro, voice command, pad, profile or condition: off = gone at once. Deleting recordings and starting fresh always ask</td></tr><tr><td width="34%">Show experimental features</td><td>Parts not yet tried enough to rely on, marked Experimental: eye tracking (the loupe that follows your eyes), the setup wizard, gestures not built yet, research recordings. They may change, or not work for you</td></tr></table><br>
+<h2><a name="part7"></a>7. Away lock</h2>
+<p>Lock the screen when the camera sees no face for a while (you walked away). Works while the tracker runs. Covering your face with a hand counts as away too.</p>
+<p><img src="../shots/en/dark/general-7.png" alt="Away lock"></p>
+<table width="100%" cellspacing="0"><tr><td width="34%">Lock the screen when I am away</td><td>Uses the desktop's own lock (cinnamon-screensaver)</td></tr><tr><td width="34%">Away for</td><td>No face for this long locks the screen</td></tr></table><br>
+<h2><a name="part8"></a>8. Starting by itself</h2>
+<p>Recordings, minigames and the eye calibration fill the screen and start by themselves after a countdown, so they work hands-free. Space starts them sooner, Esc stops.</p>
+<p><img src="../shots/en/dark/general-8.png" alt="Starting by itself"></p>
+<table width="100%" cellspacing="0"><tr><td width="34%">Starts after</td><td></td></tr></table><br>
+<h2><a name="part9"></a>9. Breaks</h2>
+<p>Pointing with your head for a long time tires the neck. A short reminder after a while of use (tracking on and your face seen); a pause of two minutes or more starts the count again.</p>
+<p><img src="../shots/en/dark/general-9.png" alt="Breaks"></p>
+<table width="100%" cellspacing="0"><tr><td width="34%">Remind me</td><td></td></tr></table><br>
+<h2><a name="part10"></a>10. Messages</h2>
+<p>Unhindered says on screen what it did and what went wrong, also while you work in another program. Warnings can stay in Unhindered's own window instead, so they never cover a presentation, a video call or a game.</p>
+<p><img src="../shots/en/dark/general-10.png" alt="Messages"></p>
+<table width="100%" cellspacing="0"><tr><td width="34%">Warnings</td><td>In the window they show in a line under the top bar until you close it; what you asked for yourself (listening, reading aloud, copied) is still shown where you are</td></tr><tr><td width="34%">Show what I just triggered</td><td>A small block on top of every program: the binding that fired and what it did, and the count while you are counting (Kiss: 2 of 3)</td></tr><tr><td width="34%">Where</td><td></td></tr><tr><td width="34%">Its text</td><td></td></tr><tr><td width="34%">Also over full-screen programs</td><td>Games, videos and presentations; off: it stays away while one is in front</td></tr><tr><td width="34%">Tell my screen reader what I triggered</td><td></td></tr></table><br>
+<h2><a name="part11"></a>11. Webcam for meetings</h2>
+<p>While Unhindered uses the camera, Zoom, Teams, Meet and other programs cannot. Unhindered can pass its picture on as a webcam of its own, "Unhindered camera": pick that camera in the meeting program.</p>
+<p><img src="../shots/en/dark/general-11.png" alt="Webcam for meetings"></p>
+<table width="100%" cellspacing="0"><tr><td width="34%">Pass the camera on to meeting programs</td><td>Your own view in the meeting program is mirrored by that program, as with a real camera; others see you the right way round</td></tr><tr><td width="34%">the camera picture (a normal webcam)</td><td></td></tr><tr><td width="34%">a black background: only what is drawn below</td><td></td></tr><tr><td width="34%">The face mesh</td><td>The points of your face, connected</td></tr><tr><td width="34%">Hands</td><td>Each hand's points, connected (the hand recogniser runs while this is on)</td></tr><tr><td width="34%">Subtitles: what is recognised</td><td>The gestures, hand shapes and counts that are on now, along the bottom (as on the Test page)</td></tr><tr><td width="34%">Face mask (for fun)</td><td>Follows your face; a kiss sends hearts, a smile sparkles. Try them all: Minigames &gt; Face masks</td></tr><tr><td width="34%">Set up the virtual camera</td><td></td></tr></table><br>
+<h2><a name="part12"></a>12. Problem report</h2>
+<p>When something does not work and you want help: a text with the versions, your computer, the cameras, a few settings and the end of the log. You read it first; nothing is sent, you save or copy it and send it yourself. Your home folder and the computer's name are left out, and so are your abilities, recordings and voice commands.</p>
+<p><img src="../shots/en/dark/general-12.png" alt="Problem report"></p>
+<table width="100%" cellspacing="0"><tr><td width="34%">Make a report…</td><td></td></tr></table><br>
+<h2><a name="part13"></a>13. Backups and starting fresh</h2>
+<p>A backup keeps everything you set up: settings, profiles, calibration, trained face and eye models, gesture maps, voice commands and pads (recordings are kept apart and are not in it). Start fresh puts it all in a backup and starts as if newly installed. Putting a backup back starts the app again.</p>
+<p><img src="../shots/en/dark/general-13.png" alt="Backups and starting fresh"></p>
+<table width="100%" cellspacing="0"><tr><td width="34%">Make a backup now</td><td></td></tr><tr><td width="34%">Put a backup back…</td><td></td></tr><tr><td width="34%">Start fresh…</td><td></td></tr></table><br>
+<h2>Good to know</h2>
+<ul><li>Camera (and more cameras), language, light or dark look, text size and letters.</li><li>What this computer can run: a check with advice; Use this advice sets it.</li><li>Start with the computer, break reminders, where messages appear.</li><li>Make a report… for a problem (nothing is sent), backups and Start fresh.</li></ul>
+<p>See also: <a href="features.html">Features</a> · <a href="profiles.html">Profiles</a></p>
+<p><a href="index.html">All pages</a></p></body></html>

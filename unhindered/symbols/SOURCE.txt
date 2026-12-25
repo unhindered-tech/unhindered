@@ -1,0 +1,6 @@
+Mulberry Symbols (https://github.com/mulberrysymbols/mulberry-symbols), commit
+fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf: every SVG of its folder EN (3436), unchanged, packed into
+mulberry-en.zip. Used by the talk pads (unhindered/talkpads.py) and offered for any pad cell.
+
+Copyright 2018-2026 Steve Lee. Licensed under the Creative Commons Attribution-ShareAlike 4.0 International
+licence: https://creativecommons.org/licenses/by-sa/4.0/

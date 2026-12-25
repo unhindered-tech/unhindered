@@ -1,0 +1,60 @@
+[
+ {
+  "card": "Het vergrootglas van het systeem",
+  "about": "De eigen zoom van het bureaublad (Cinnamon, GNOME, Xfce; MATE heeft er geen). Hij volgt de aanwijzer: beweeg die met je hoofd, of met een cameramuis (bv. een kus) in de modus Alleen gebaren. Gaat weer uit als de app stopt.",
+  "items": [
+   [
+    "Zoom",
+    "gebruikt als het vergrootglas opent"
+   ],
+   [
+    "+ Koppeling toevoegen: Vergrootglas aan/uit",
+    ""
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Leesliniaal",
+  "about": "Een balk over het scherm bij de regel die je leest, boven elk programma. Hij blijft stil terwijl je een regel leest en gaat naar een nieuwe regel zodra je erbuiten wijst (of kijkt). Sommige lezers houden zo makkelijker hun plek vast, anderen niet: probeer het. Tip: maak alleen boven donkerder, dan vervagen de gelezen regels en blijven de volgende leesbaar.",
+  "items": [
+   [
+    "Leesliniaal tonen",
+    ""
+   ],
+   [
+    "Stijl",
+    ""
+   ],
+   [
+    "Kleur",
+    ""
+   ],
+   [
+    "Sterkte van de balk",
+    "hoe sterk de kleur van de balk over de tekst ligt (lager: doorzichtiger)"
+   ],
+   [
+    "Hoogte",
+    "ongeveer één of twee regels van de tekst die je leest"
+   ],
+   [
+    "Daarbuiten donkerder",
+    ""
+   ],
+   [
+    "Volgt",
+    "de tekstcursor: hij volgt wat het laatst bewoog; daarvoor wordt de toegankelijkheidskoppeling van het bureaublad aangezet (zoals een schermlezer doet; een browser die al open was moet misschien opnieuw starten). Met de ogen (vraagt een oogkalibratie: pagina Visuele hulp) beweegt hij pas als ze duidelijk ergens anders rusten, en hij komt binnen een paar regels uit: de hoofdaanwijzer is preciezer"
+   ],
+   [
+    "De aanwijzer",
+    "zodat de aanwijzer de woorden die je leest niet bedekt"
+   ],
+   [
+    "+ Koppeling toevoegen: Leesliniaal aan/uit",
+    ""
+   ]
+  ],
+  "shot": 2
+ }
+]

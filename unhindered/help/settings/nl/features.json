@@ -1,0 +1,92 @@
+[
+ {
+  "card": "Wat ik kan",
+  "about": "Hier ingesteld (of getest door de instelhulp). Niet ingesteld = alles blijft aan.",
+  "items": [
+   [
+    "Head: turn left and right",
+    ""
+   ],
+   [
+    "Head: look up and down",
+    ""
+   ],
+   [
+    "Wenkbrauwen: optrekken",
+    ""
+   ],
+   [
+    "Mond: glimlachen, kussen, opzij bewegen",
+    ""
+   ],
+   [
+    "Ogen: met één oog knipogen",
+    ""
+   ],
+   [
+    "Linkerhand: laten zien aan de camera en vormen maken",
+    ""
+   ],
+   [
+    "Rechterhand: laten zien aan de camera en vormen maken",
+    ""
+   ],
+   [
+    "Geluiden maken (woorden, een tongklak, neuriën…)",
+    ""
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Functies van Unhindered",
+  "about": "Automatisch = aan, tenzij je niets kunt van wat het nodig heeft. Uit: de pagina verdwijnt uit het menu en het draait niet (handgebaren uit: helemaal geen handherkenning; stem uit: de microfoon blijft dicht; hoofdaanwijzer en gezichtsuitdrukkingen allebei uit: helemaal geen gezichtsherkenning).",
+  "items": [
+   [
+    "Head moves the pointer",
+    ""
+   ],
+   [
+    "Gezichtsuitdrukkingen",
+    ""
+   ],
+   [
+    "Handgebaren (cameramuis, scrollen, combinaties)",
+    ""
+   ],
+   [
+    "Aantal handen zoeken",
+    "twee laat gebaren met links en rechts tegelijk werken; elk beeld duurt ~70% langer"
+   ],
+   [
+    "Geluidsherkenning (woorden en geluiden)",
+    ""
+   ],
+   [
+    "Toetsenborden zinnen (pads)",
+    ""
+   ],
+   [
+    "Geprinte markers (omhoog houden als trigger, of om te wijzen)",
+    ""
+   ],
+   [
+    "Visual aids, dwell click",
+    ""
+   ],
+   [
+    "Leesondersteuning (voorlezen)",
+    ""
+   ],
+   [
+    "Minigames",
+    ""
+   ],
+   [
+    "Trainingsopnames",
+    ""
+   ]
+  ],
+  "shot": 2
+ }
+]

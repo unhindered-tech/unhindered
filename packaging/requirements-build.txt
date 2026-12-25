@@ -1,0 +1,3 @@
+# Build tools only (not needed to run from source): packaging/build-*.sh
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.8

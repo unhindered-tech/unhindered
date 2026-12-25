@@ -1,0 +1,95 @@
+unhindered - webcam head and face tracking as a mouse, keyboard and game controller, offline
+Copyright (C) 2026 Unhindered (https://unhindered.tech)
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public
+License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any
+later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied
+warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more
+details. You should have received a copy of the GNU General Public License along with this program (LICENSE).
+If not, see <https://www.gnu.org/licenses/>.
+
+unhindered uses third-party software and models that keep their own licenses. They are not part of this
+repository; they are installed with pip (requirements.txt) or downloaded into models/ by the user:
+
+- MediaPipe (Google): Apache License 2.0. https://github.com/google-ai-edge/mediapipe
+- MediaPipe models face_landmarker.task and gesture_recognizer.task (Google, models/, downloaded from Google's
+  model storage): published under the Apache License 2.0 according to their model cards; check the model cards
+  before redistributing them.
+- Qt for Python / PySide6 (The Qt Company): GNU LGPL v3 (or a commercial Qt license). unhindered uses the
+  unmodified PySide6 package installed by pip.
+- OpenCV (opencv-contrib-python): Apache License 2.0.
+- NumPy: BSD 3-Clause License.
+- python-sounddevice: MIT License; PortAudio: MIT-style license (installed with MediaPipe).
+- Word lists for word prediction (unhindered/words/, made by tools/make_wordlists.py): word frequencies from
+  wordfreq (Robyn Speer et al., https://github.com/rspeer/wordfreq), data licensed CC BY-SA 4.0
+  (https://creativecommons.org/licenses/by-sa/4.0/); the lists are adapted (filtered and cut to 40,000 words) and
+  shared under the same licence.
+- Word-pair tables for word prediction (unhindered/words/*-pairs.txt, *-triples.txt and the extra known words
+  *-known.txt, made by tools/make_wordpairs.py): counted from the sentences of Tatoeba (https://tatoeba.org),
+  licensed CC BY 2.0 FR (https://creativecommons.org/licenses/by/2.0/fr/); the tables are adapted (word pairs and
+  triples counted and cut, names left out). Sentence export of 2026-11-28.
+- The rarer words for autocorrect (unhindered/words/*-more.txt, made by tools/make_wordlists.py): wordfreq's
+  large lists (as above), CC BY-SA 4.0, adapted (words down to a Zipf frequency of 1.5, with that frequency) and
+  shared under the same licence.
+- Dictation models (models/asr/, downloaded by install-dev.sh): OpenAI Whisper small and base
+  (https://github.com/openai/whisper), MIT License, in the ONNX form published by k2-fsa (sherpa-onnx).
+- sherpa-onnx (k2-fsa, Next-gen Kaldi): Apache License 2.0. https://github.com/k2-fsa/sherpa-onnx
+- Word commands: Vosk (Alpha Cephei; built on Kaldi), Apache License 2.0, https://github.com/alphacep/vosk-api
+  (its library only), with the small Dutch (vosk-model-small-nl-0.22) and English (vosk-model-small-en-us-0.15)
+  models, Apache License 2.0 (https://alphacephei.com/vosk/models; models/vosk/, downloaded by install-dev.sh).
+- Braille on Windows (models/braille/, packaging/get-liblouis-windows.ps1): liblouis 3.40.0, liblouis.dll and the
+  braille tables nl-NL-g0, en-ueb-g1, en-ueb-g2 with the tables they include, from liblouis's own Windows release
+  (https://github.com/liblouis/liblouis), GNU Lesser General Public License 2.1 or later (packaging/licences/
+  LGPL-2.1.txt). The DLL is a separate file that Unhindered loads at run time and that may be replaced by another
+  build of liblouis; its source is at https://github.com/liblouis/liblouis/releases/tag/v3.40.0. On Linux the
+  system's own liblouis is used (package python3-louis).
+- The game controller on Windows (models/viiper/, packaging/get-viiper-windows.ps1): VIIPER 0.10.1, Copyright
+  Peter Repukat, GNU General Public License 3.0 (https://github.com/Alia5/VIIPER; source at
+  https://github.com/Alia5/VIIPER/releases/tag/v0.10.1). A separate program that Unhindered starts and talks to over
+  127.0.0.1. It needs the usbip-win2 driver (https://github.com/vadimgrn/usbip-win2, BSD 2-Clause License), which is
+  not included: the person installs it.
+- Text from the screen (models/ocr-pp/): PaddleOCR's PP-OCRv6 text detection and recognition models (small and
+  tiny), Copyright PaddlePaddle Authors, Apache License 2.0 (https://github.com/PaddlePaddle/PaddleOCR), in the ONNX
+  form published by the RapidOCR project (https://github.com/RapidAI/RapidOCR, Apache License 2.0). Run by OpenCV.
+- Text from the screen (models/ocr/, unpacked by install-dev.sh from the Ubuntu packages): Tesseract OCR 5 and its
+  Dutch and English language data, Apache License 2.0 (https://github.com/tesseract-ocr/tesseract); Leptonica,
+  BSD-2-Clause-style licence (http://leptonica.org). Their copyright files are in models/ocr/licences/.
+  On Windows (packaging/get-tesseract-windows.ps1): the Tesseract project's own Windows build 5.5.3
+  (https://github.com/tesseract-ocr/tesseract/releases, Apache License 2.0) with the libraries tesseract.exe loads,
+  each under its own licence: Leptonica (BSD-2-Clause), libtiff (libtiff licence), libjpeg-turbo (IJG/BSD), libpng
+  (libpng licence), giflib (MIT), libwebp and sharpyuv (BSD-3-Clause), OpenJPEG (BSD-2-Clause), LERC (Apache-2.0),
+  zlib (zlib licence), zstd (BSD-3-Clause), xz/liblzma (0BSD), lz4 (BSD-2-Clause), bzip2 (bzip2 licence), libdeflate
+  (MIT), brotli (MIT), libb2 (CC0-1.0), libarchive (BSD-2-Clause), curl (curl licence), libssh2 (BSD-3-Clause), libpsl
+  (MIT), expat (MIT), libgcc and libstdc++ (GPL-3.0 with the GCC Runtime Library Exception), winpthreads (MIT and ZPL),
+  libiconv (LGPL-2.1), gettext's libintl (LGPL-2.1), libidn2 and libunistring (LGPL-3.0 or GPL-2.0), JBIG-KIT
+  (GPL-2.0-or-later). tesseract.exe is a separate program that Unhindered starts; the LGPL and GPL libraries are used
+  only by it. Their source code: the projects' own sites, and the MSYS2 packages the build is made from
+  (https://packages.msys2.org).
+- Mulberry Symbols (unhindered/symbols/mulberry-en.zip: the whole English set, the pictures of pad cells): Copyright 2018-2026 Steve Lee,
+  https://github.com/mulberrysymbols/mulberry-symbols, licensed under Creative Commons Attribution-ShareAlike 4.0
+  (https://creativecommons.org/licenses/by-sa/4.0/). Used unchanged; source and commit in unhindered/symbols/SOURCE.txt.
+- Atkinson Hyperlegible typeface (unhindered/fonts/, the app's "easier to read" typeface option): Copyright 2020
+  Braille Institute of America, Inc., SIL Open Font License 1.1 (unhindered/fonts/OFL.txt).
+- Read-aloud voices (models/voices/, downloaded by install-dev.sh): voice models of Piper
+  (https://huggingface.co/rhasspy/piper-voices, MIT), each folder with its MODEL_CARD; per those cards:
+  nl_NL-ronnie, nl_NL-pim, nl_BE-nathalie and en_US-joe: Open Home Foundation voice datasets, CC0; nl_BE-rdh: Dutch VL
+  TTS dataset, CC0; en_GB-alba: "Alba", CSTR, University of Edinburgh (https://datashare.ed.ac.uk/handle/10283/3270),
+  CC BY 4.0; en_GB-cori (also the starting point of ronnie, nathalie and alba where their card says "hifi_tts_92"):
+  Hi-Fi Multi-Speaker English TTS Dataset, NVIDIA Corporation (https://www.openslr.org/109/), CC BY 4.0, the voice of
+  Cori Samuel; en_US-kristin and en_US-ljspeech (converted by k2-fsa): public domain (LibriVox, LJ Speech).
+  CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. Changed by Unhindered: metadata added and tokens renamed
+  (tools/make_voice.py), the sound of the voices is not changed. The voices include espeak-ng data (GPL v3), its
+  phoneme table changed by the same tool.
+- Noise-reduced microphone (models/denoise/, converted by k2-fsa for sherpa-onnx, downloaded by install-dev.sh): GTCRN
+  (https://github.com/Xiaobin-Rong/gtcrn), Copyright (c) 2024 Xiaobin Rong, MIT License; DPDFNet
+  (https://github.com/ceva-ip/DPDFNet), Ceva, Apache License 2.0.
+- Optional, gaze try-out only (gazenet.py): yakhyo/gaze-estimation MobileOne S0 weights, MIT License, downloaded
+  into ~/.local/share/unhindered/models/ by the user.
+
+Their licenses (Apache 2.0, LGPL v3, BSD, MIT) can be combined with the GPL v3. Whoever passes on
+unhindered together with any of these must also follow their licenses.
+
+unhindered/benchdata/face.jpg: a crop of the portrait of astronaut Eileen Collins, NASA (public domain), as
+shipped with scikit-image's test data. Used only as the test picture of the computer check (benchmark.py).

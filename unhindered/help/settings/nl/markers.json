@@ -1,0 +1,28 @@
+[
+ {
+  "card": "Het vel",
+  "about": "Print het vel op 100 %, knip een marker uit met zijn witte rand en houd hem plat voor de camera, of maak hem vast aan een kaart, een pet of een mondstok. Grotere markers worden van verder weg gevonden, en ook terwijl ze bewegen.",
+  "items": [
+   [
+    "Geprinte grootte",
+    "de zijde van het zwarte vierkant dat je uitknipt; het vel wordt in deze maat gemaakt"
+   ],
+   [
+    "Het markervel maken…",
+    ""
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Wat een marker kan activeren",
+  "about": "Elk van de 10 markers is een trigger voor koppelingen (pagina Koppelingen, \"Geprinte markers\"): gewoon getoond, de kant waar zijn bovenkant naar wijst (rechtop, naar links, ondersteboven, naar rechts), opzij gekanteld, één rand dichter bij de camera, en gedraaid als een draaiknop: elke stap die je hem draait is één trigger, naar links of naar rechts (koppel aan elk een toets, of Scrollen: een klik per stap). Gekoppeld aan \"Aanwijzer bewegen\" beweegt een omhoog gehouden marker de aanwijzer zo ver als je hem beweegt.",
+  "items": [
+   [
+    "Een draaistap",
+    "hoe ver je een marker draait voor één stap: elk getal, ook meer dan een hele draai (360). Bij maar een paar graden kan het beven van een hand al een stap zijn"
+   ]
+  ],
+  "shot": 2
+ }
+]

@@ -1,0 +1,28 @@
+[
+ {
+  "card": "The sheet",
+  "about": "Print the sheet at 100 %, cut out a marker with its white edge and hold it up flat to the camera, or fix it to a card, a cap or a mouth stick. Bigger markers are found from further away and while they move.",
+  "items": [
+   [
+    "Printed size",
+    "the side of the black square you cut out; the sheet is made in this size"
+   ],
+   [
+    "Make the marker sheet…",
+    ""
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "What a marker can trigger",
+  "about": "Each of the 10 markers is a trigger for bindings (Bindings page, \"Printed markers\"): shown at all, the way its top points (upright, to your left, upside down, to your right), tilted sideways, one edge nearer the camera, and turned like a dial: every step you turn it is one trigger, to your left or to your right (bind a key to each, or Scroll: a notch a step). Bound to \"Move the pointer\", a held-up marker moves the pointer as far as you move it.",
+  "items": [
+   [
+    "A dial step",
+    "how far you turn a marker for one step: any number, also more than a full turn (360). With only a few degrees the wobble of a hand can already be a step"
+   ]
+  ],
+  "shot": 2
+ }
+]

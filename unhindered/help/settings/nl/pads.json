@@ -1,0 +1,158 @@
+[
+ {
+  "card": "Pad",
+  "about": "",
+  "items": [
+   [
+    "Pad",
+    ""
+   ],
+   [
+    "Voorbeeld",
+    ""
+   ],
+   [
+    "Nieuw",
+    ""
+   ],
+   [
+    "Kopiëren",
+    ""
+   ],
+   [
+    "Verwijderen",
+    ""
+   ],
+   [
+    "Terug naar ingebouwd",
+    ""
+   ],
+   [
+    "Koppelen: twee keer wenkbrauwen opent hem",
+    ""
+   ]
+  ],
+  "shot": 1
+ },
+ {
+  "card": "Op het scherm",
+  "about": "Voor elke pad. Sleep een open pad aan de ⠿-regel bovenaan om hem ergens anders te zetten.",
+  "items": [
+   [
+    "Pads tonen",
+    ""
+   ]
+  ],
+  "shot": 2
+ },
+ {
+  "card": "Instellingen",
+  "about": "",
+  "items": [
+   [
+    "Kolommen",
+    ""
+   ],
+   [
+    "Rijen",
+    ""
+   ],
+   [
+    "Tempo",
+    "voorzichtig: een gebaar moet even gezien worden (3 camerabeelden) voordat het typt, en als hetzelfde gebaar twee keer iets anders doet, wacht één keer 0,7 s op een tweede. Snel: het typt na 2 beelden, meteen, en maakt de letter ongedaan als er een tweede volgt"
+   ],
+   [
+    "Zegt zinnen in",
+    "de stem voor de say:-opties (een kort woord als Ja of Hallo is op zich niet te herkennen)"
+   ],
+   [
+    "Een vak wordt gekozen door",
+    "scannen: voor één betrouwbare beweging. Je optiegebaar (elk ervan) kiest de oplichtende rij, dan het oplichtende vak, dan (een vak met meer opties, zoals abc) de oplichtende optie; langer vastgehouden doet het de keuze voor vasthouden (een hoofdletter)"
+   ],
+   [
+    "Het hele scherm vullen",
+    ""
+   ],
+   [
+    "Grootte",
+    "de vakken en hun letters, ten opzichte van de gewone grootte (1,5 = anderhalf keer zo groot)"
+   ],
+   [
+    "Dekking",
+    "lager: wat onder het pad ligt schijnt erdoor (de tekst waarin je typt, als het pad erover ligt)"
+   ],
+   [
+    "Vasthoudtijden",
+    "seconden, bijv. 0.8 (vastgehouden = het alternatief) of 0.5, 1, 1.5 (iets anders per vasthoudtijd; schrijf ze in een cel als a|A|…)"
+   ],
+   [
+    "Vastgehouden = hoofdletter (voor opties zonder |)",
+    ""
+   ],
+   [
+    "Elk getypt woord hardop zeggen",
+    ""
+   ],
+   [
+    "Hoofdbeweging",
+    "hoe ver je je hoofd draait om het hele pad over te gaan: 1 = je gekalibreerde bereik (zoals het scherm); meer = grotere bewegingen, makkelijker richten; minder = kleine bewegingen"
+   ],
+   [
+    "Stabiliteit",
+    "vlakt een trillend hoofd af: het omlijnde vak volgt je hoofd over ongeveer deze tijd, zodat het bij trillen niet tussen twee vakken heen en weer springt (0 = meteen; probeer 0,2-0,3 s)"
+   ],
+   [
+    "Op een cel blijven",
+    "hoe ver je voorbij de rand van een vak moet voordat het volgende vak omlijnd wordt, als deel van een vak (0,25 = een kwart vak): hoger houdt het vak vast terwijl je het gebaar maakt, lager wisselt eerder"
+   ],
+   [
+    "Opties per cel",
+    "elk met een eigen gebaar"
+   ],
+   [
+    "Optie 1 gebaar: Links knipogen",
+    ""
+   ],
+   [
+    "Optie 2 gebaar: Wenkbrauwen optrekken",
+    ""
+   ],
+   [
+    "Optie 3 gebaar: Rechts knipogen",
+    ""
+   ],
+   [
+    "Optie 4 gebaar: Kus (lippen naar voren)",
+    ""
+   ]
+  ],
+  "shot": 3
+ },
+ {
+  "card": "Vakken",
+  "about": "Klik op een vak om het te veranderen: wat het doet, hoe breed en hoog het is (een lange rij woordsuggesties), of een regel die laat zien wat je typte. An option is: one character (a; held: A), or anything a binding can do, picked with Do (a mouse button, keys, text, words to say aloud, another pad, a program ...). Empty = nothing.",
+  "items": [
+   [
+    "+ Rij bovenaan",
+    ""
+   ],
+   [
+    "+ Rij onderaan",
+    ""
+   ],
+   [
+    "+ Kolom links",
+    ""
+   ],
+   [
+    "+ Kolom rechts",
+    ""
+   ],
+   [
+    "Vakje wijzigen…",
+    ""
+   ]
+  ],
+  "shot": 4
+ }
+]
